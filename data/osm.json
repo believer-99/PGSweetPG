@@ -1,0 +1,4154 @@
+[
+  {
+    "id": "osm-node-7021303613",
+    "name": "Sri Balaji Mens Paying Guest Hostel",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.442252,
+      78.3880862
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/7021303613",
+    "source_fetched_at": "2026-12-25T19:43:34.697431+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-7021303637",
+    "name": "RR Girls PG",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4425561,
+      78.3858002
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/7021303637",
+    "source_fetched_at": "2026-12-25T19:43:34.697467+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-7021303645",
+    "name": "Sri Vinayaka Women's Pg And Hostel",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4431331,
+      78.3885869
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/7021303645",
+    "source_fetched_at": "2026-12-25T19:43:34.697471+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-7021303653",
+    "name": "Lotus Grand Pg for Women",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4432799,
+      78.3860045
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/7021303653",
+    "source_fetched_at": "2026-12-25T19:43:34.697474+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-7021303660",
+    "name": "Sri Srinivasa PG hostel",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4463373,
+      78.3880181
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/7021303660",
+    "source_fetched_at": "2026-12-25T19:43:34.697477+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-7021303661",
+    "name": "Sri Sai Vinayaka Men's PG and Hostel",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4468578,
+      78.3873343
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/7021303661",
+    "source_fetched_at": "2026-12-25T19:43:34.697479+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-7025820789",
+    "name": "Shri Sai Varshith Working Men's Hostel & PG",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4436959,
+      78.3927028
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/7025820789",
+    "source_fetched_at": "2026-12-25T19:43:34.697481+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-7025820794",
+    "name": "Sai Nandhini Womens hostel PG & Deluxe",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4436789,
+      78.3910568
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/7025820794",
+    "source_fetched_at": "2026-12-25T19:43:34.697483+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-7025820795",
+    "name": "Sai Tirumala Grand Womens Pg and Hostel",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4437786,
+      78.3910706
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/7025820795",
+    "source_fetched_at": "2026-12-25T19:43:34.697485+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-7025820800",
+    "name": "Amma MEN'S PG & hostel",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4443351,
+      78.3907871
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/7025820800",
+    "source_fetched_at": "2026-12-25T19:43:34.697497+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-7025820895",
+    "name": "Brundavan Women PG",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4420022,
+      78.3910416
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/7025820895",
+    "source_fetched_at": "2026-12-25T19:43:34.697500+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-7025820896",
+    "name": "Satyalaxmi PG Mens Hostel",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4417668,
+      78.3910338
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/7025820896",
+    "source_fetched_at": "2026-12-25T19:43:34.697512+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-10171328856",
+    "name": "Laxmi Srinivasa Mens PG",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4508027,
+      78.3940007
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/10171328856",
+    "source_fetched_at": "2026-12-25T19:43:34.697514+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-10280145241",
+    "name": "Sri Venkateshwara Pg/Men's Hostel",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4410291,
+      78.3933919
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/10280145241",
+    "source_fetched_at": "2026-12-25T19:43:34.697517+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-12617333252",
+    "name": "Pragathi Executive MEN's PG/Hostel",
+    "city": "Hyderabad",
+    "area": "JV Colony, Rajiv gandhi Nagar, Gachibowli, Hyderabad, Telangana 500032",
+    "coords": [
+      17.4444216,
+      78.3593381
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/12617333252",
+    "source_fetched_at": "2026-12-25T19:43:34.697519+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-13088335494",
+    "name": "siri womens pg",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4401231,
+      78.359664
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/13088335494",
+    "source_fetched_at": "2026-12-25T19:43:34.697521+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-13287712043",
+    "name": "Venkata Lakshmi PG for Men",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4504728,
+      78.3705985
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/13287712043",
+    "source_fetched_at": "2026-12-25T19:43:34.697523+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-13287712044",
+    "name": "Kartik's Elite PG For Men",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4506809,
+      78.370184
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/13287712044",
+    "source_fetched_at": "2026-12-25T19:43:34.697526+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-13287712045",
+    "name": "Sri Venkateswara Women's PG",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4508428,
+      78.3700728
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/13287712045",
+    "source_fetched_at": "2026-12-25T19:43:34.697527+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-13287712046",
+    "name": "Sri Lakshmi Narasimha Women's PG",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.450993,
+      78.3699007
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/13287712046",
+    "source_fetched_at": "2026-12-25T19:43:34.697530+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-13903511907",
+    "name": "Anu Co-Living PG",
+    "city": "Hyderabad",
+    "area": "Street No.1, Indira Nagar, Gachibowli",
+    "coords": [
+      17.4432912,
+      78.3612023
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/13903511907",
+    "source_fetched_at": "2026-12-25T19:43:34.697543+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-14492781893",
+    "name": "Sai Sucasa Mens PG",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.44162,
+      78.3675783
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/14492781893",
+    "source_fetched_at": "2026-12-25T19:43:34.697557+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-356020010",
+    "name": "Manikanta PG, Mens Hostel",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4447004,
+      78.3877775
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/356020010",
+    "source_fetched_at": "2026-12-25T19:43:34.697561+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-356201493",
+    "name": "Vathsalya Mens PG",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4399703,
+      78.3923968
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/356201493",
+    "source_fetched_at": "2026-12-25T19:43:34.697563+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-413247256",
+    "name": "Teja Men's PG & Hostel",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4613265,
+      78.3658592
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": true
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/413247256",
+    "source_fetched_at": "2026-12-25T19:43:34.697565+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-416924152",
+    "name": "Sri Venketeswara Luxury Women's PG",
+    "city": "Hyderabad",
+    "area": "Road No:3, SiddiqNagar",
+    "coords": [
+      17.4508049,
+      78.3695814
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/416924152",
+    "source_fetched_at": "2026-12-25T19:43:34.697567+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-523278287",
+    "name": "Happy Homes Men's PG",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4483177,
+      78.358712
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/523278287",
+    "source_fetched_at": "2026-12-25T19:43:34.697569+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-543840927",
+    "name": "Venkateswara Men's PG",
+    "city": "Hyderabad",
+    "area": "JV Colony",
+    "coords": [
+      17.445441,
+      78.3595875
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/543840927",
+    "source_fetched_at": "2026-12-25T19:43:34.697582+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-568255056",
+    "name": "Sri Srinivasa Men's PG",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4469994,
+      78.3917989
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/568255056",
+    "source_fetched_at": "2026-12-25T19:43:34.697584+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-631843144",
+    "name": "Amar Sai Mens PG",
+    "city": "Hyderabad",
+    "area": "Area not supplied",
+    "coords": [
+      17.4445466,
+      78.3883394
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/631843144",
+    "source_fetched_at": "2026-12-25T19:43:34.697586+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-631843145",
+    "name": "SS Men's Hostel & PG",
+    "city": "Hyderabad",
+    "area": "HITEC City Road, Madhapur",
+    "coords": [
+      17.4440841,
+      78.3881227
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": true
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/631843145",
+    "source_fetched_at": "2026-12-25T19:43:34.697598+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-753867330",
+    "name": "karthikeya mens PG",
+    "city": "Hyderabad",
+    "area": "Opposite Samskruthi hotel, Gachibowli",
+    "coords": [
+      17.4508378,
+      78.3643322
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/753867330",
+    "source_fetched_at": "2026-12-25T19:43:34.697611+00:00",
+    "osm_data_timestamp": "2026-12-25T19:40:50Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-1471128634",
+    "name": "Janodhaya Working women's hostel",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9364715,
+      77.6169229
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/1471128634",
+    "source_fetched_at": "2026-12-25T19:43:43.103547+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-1473330362",
+    "name": "Sri Sai Balaji PG For Girls",
+    "city": "Bengaluru",
+    "area": "Aswini Layout",
+    "coords": [
+      12.9404194,
+      77.6289278
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/1473330362",
+    "source_fetched_at": "2026-12-25T19:43:43.103573+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-3803124367",
+    "name": "Nissi Ladies PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9259248,
+      77.6772238
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/3803124367",
+    "source_fetched_at": "2026-12-25T19:43:43.103578+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-4371004691",
+    "name": "Balaji PG for Boys",
+    "city": "Bengaluru",
+    "area": "8th cross SECTOR 1 HSR LAYOUT",
+    "coords": [
+      12.9191363,
+      77.6488536
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": true
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/4371004691",
+    "source_fetched_at": "2026-12-25T19:43:43.103618+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-4373986291",
+    "name": "Sai ram Ladies PG, Koramangala",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9259212,
+      77.6389613
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/4373986291",
+    "source_fetched_at": "2026-12-25T19:43:43.103623+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-4443775288",
+    "name": "Sri Sai Balaji PG",
+    "city": "Bengaluru",
+    "area": "Ramaiah raju layout, outer ring road behind aswini astoriya,2nd main cross,",
+    "coords": [
+      12.927817,
+      77.6717213
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/4443775288",
+    "source_fetched_at": "2026-12-25T19:43:43.103626+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-4445059635",
+    "name": "Sri Laxmi PG",
+    "city": "Bengaluru",
+    "area": "Sobha Garnet, Iblur Village, Bellandur",
+    "coords": [
+      12.9217691,
+      77.6649558
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/4445059635",
+    "source_fetched_at": "2026-12-25T19:43:43.103629+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-4447114330",
+    "name": "Sri Ram Luxury PG for Gents",
+    "city": "Bengaluru",
+    "area": "Ramaiah raju layout, outer ring road behind aswini astoriya,2nd main cross",
+    "coords": [
+      12.9362604,
+      77.6869852
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/4447114330",
+    "source_fetched_at": "2026-12-25T19:43:43.103631+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-4665107093",
+    "name": "PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      13.0394873,
+      77.6209148
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/4665107093",
+    "source_fetched_at": "2026-12-25T19:43:43.103634+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-4922958070",
+    "name": "Sri Balaji PG",
+    "city": "Bengaluru",
+    "area": "5th Cross Road",
+    "coords": [
+      12.9827118,
+      77.7490158
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/4922958070",
+    "source_fetched_at": "2026-12-25T19:43:43.103638+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-5643902791",
+    "name": "Ashwini PG for Men",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9243173,
+      77.6741733
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/5643902791",
+    "source_fetched_at": "2026-12-25T19:43:43.103640+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-6137642777",
+    "name": "Amulya Womens' PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9084589,
+      77.6836162
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/6137642777",
+    "source_fetched_at": "2026-12-25T19:43:43.103644+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-6313710085",
+    "name": "The Hood Co-Living Hostel",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9349622,
+      77.6221915
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/6313710085",
+    "source_fetched_at": "2026-12-25T19:43:43.103646+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-6761308188",
+    "name": "Ravindra PG for gents",
+    "city": "Bengaluru",
+    "area": "NR Layout Road",
+    "coords": [
+      12.9219011,
+      77.6765701
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/6761308188",
+    "source_fetched_at": "2026-12-25T19:43:43.103649+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-6795635866",
+    "name": "Amaravathi PG for gents",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9832096,
+      77.733053
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/6795635866",
+    "source_fetched_at": "2026-12-25T19:43:43.103652+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-7164365775",
+    "name": "Sion PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9154137,
+      77.6106349
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/7164365775",
+    "source_fetched_at": "2026-12-25T19:43:43.103654+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-8288379217",
+    "name": "Sri Balaji Men's PG",
+    "city": "Bengaluru",
+    "area": "4 th criss road",
+    "coords": [
+      13.0369061,
+      77.6148395
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/8288379217",
+    "source_fetched_at": "2026-12-25T19:43:43.103657+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-9961691817",
+    "name": "Royal Comforts PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9413521,
+      77.6277788
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/9961691817",
+    "source_fetched_at": "2026-12-25T19:43:43.103659+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-11153257896",
+    "name": "SLN Classic PG for Ladies",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9339687,
+      77.618757
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/11153257896",
+    "source_fetched_at": "2026-12-25T19:43:43.103662+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-11259898775",
+    "name": "PSR Luxury PG for Gents",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9126681,
+      77.6284933
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/11259898775",
+    "source_fetched_at": "2026-12-25T19:43:43.103664+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-11287892332",
+    "name": "Anarghya PG for Ladies",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9142759,
+      77.6127753
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/11287892332",
+    "source_fetched_at": "2026-12-25T19:43:43.103666+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-11296660892",
+    "name": "SVNS PG for Ladies",
+    "city": "Bengaluru",
+    "area": "11th Main Road",
+    "coords": [
+      12.9135075,
+      77.6082455
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/11296660892",
+    "source_fetched_at": "2026-12-25T19:43:43.103668+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-11640105922",
+    "name": "Sri Lakshmi PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9190676,
+      77.6710363
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/11640105922",
+    "source_fetched_at": "2026-12-25T19:43:43.103671+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-12088166849",
+    "name": "SS PG for boys",
+    "city": "Bengaluru",
+    "area": "K Narayanapura - Kristu Jayanti Rd.",
+    "coords": [
+      13.0581713,
+      77.6438904
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/12088166849",
+    "source_fetched_at": "2026-12-25T19:43:43.103673+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-12617079068",
+    "name": "Shri Harshita Pg For Ladies",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9390874,
+      77.6317348
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/12617079068",
+    "source_fetched_at": "2026-12-25T19:43:43.103678+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-12901421216",
+    "name": "Sri Raksha PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9823071,
+      77.7515524
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/12901421216",
+    "source_fetched_at": "2026-12-25T19:43:43.103680+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-12955879002",
+    "name": "Sri Sai Premium Co-living",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9823851,
+      77.7515859
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/12955879002",
+    "source_fetched_at": "2026-12-25T19:43:43.103683+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-12965773686",
+    "name": "Sunrise Coliving PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9831515,
+      77.7528422
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/12965773686",
+    "source_fetched_at": "2026-12-25T19:43:43.103685+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-12972935993",
+    "name": "Home Living PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9820748,
+      77.7514765
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/12972935993",
+    "source_fetched_at": "2026-12-25T19:43:43.103687+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-13070773911",
+    "name": "Vijayalakshmi PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9364574,
+      77.6190999
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/13070773911",
+    "source_fetched_at": "2026-12-25T19:43:43.103689+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-13358927234",
+    "name": "Nextdoor Livinn PG for Gents",
+    "city": "Bengaluru",
+    "area": "Ashoka Residency, Patel Narayana Reddy Layout",
+    "coords": [
+      12.9395677,
+      77.6264907
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": true
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/13358927234",
+    "source_fetched_at": "2026-12-25T19:43:43.103691+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-13690167801",
+    "name": "SLV delux PG for gents",
+    "city": "Bengaluru",
+    "area": "2nd Cross Road",
+    "coords": [
+      13.0575879,
+      77.5990344
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/13690167801",
+    "source_fetched_at": "2026-12-25T19:43:43.103693+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-14177876301",
+    "name": "Sri Srinivasa Ladies and Gents PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.8512907,
+      77.6687225
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/14177876301",
+    "source_fetched_at": "2026-12-25T19:43:43.103695+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-14257202102",
+    "name": "Tranquil Coliving",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9642536,
+      77.7334052
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/14257202102",
+    "source_fetched_at": "2026-12-25T19:43:43.103698+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-14356629208",
+    "name": "Sai comforts pg for gents",
+    "city": "Bengaluru",
+    "area": "3rd main road, 8th block, koramangala",
+    "coords": [
+      12.9433229,
+      77.6215074
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/14356629208",
+    "source_fetched_at": "2026-12-25T19:43:43.103701+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-116708820",
+    "name": "Sri Ganesh PG Road",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9101431,
+      77.6813992
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/116708820",
+    "source_fetched_at": "2026-12-25T19:43:43.103706+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-255762670",
+    "name": "Royal Luxury PG For Gents",
+    "city": "Bengaluru",
+    "area": "1st Ave, Teacher's Colony, Jakkasandra, 1st Block Koramangala, HSR Layout 5th Sector",
+    "coords": [
+      12.9184936,
+      77.6322358
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/255762670",
+    "source_fetched_at": "2026-12-25T19:43:43.103708+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-308857573",
+    "name": "Welive Co-Living",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9284952,
+      77.6720871
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/308857573",
+    "source_fetched_at": "2026-12-25T19:43:43.103711+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-346770778",
+    "name": "Sravhya PG for Ladies",
+    "city": "Bengaluru",
+    "area": "Pattandur Agrahara Road",
+    "coords": [
+      12.9831711,
+      77.7333625
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/346770778",
+    "source_fetched_at": "2026-12-25T19:43:43.103714+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-346770817",
+    "name": "Sravhya PG for Gents",
+    "city": "Bengaluru",
+    "area": "Pattandur Agrahara Road",
+    "coords": [
+      12.9832865,
+      77.7334699
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/346770817",
+    "source_fetched_at": "2026-12-25T19:43:43.103724+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-347187700",
+    "name": "SLN Classic PG for Ladies",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9339349,
+      77.6187915
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/347187700",
+    "source_fetched_at": "2026-12-25T19:43:43.103727+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-347552626",
+    "name": "Abhi PG for Mens",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      13.0417139,
+      77.6156968
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/347552626",
+    "source_fetched_at": "2026-12-25T19:43:43.103730+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-348106832",
+    "name": "Signature Co-Living PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9282223,
+      77.6735221
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/348106832",
+    "source_fetched_at": "2026-12-25T19:43:43.103733+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-348107359",
+    "name": "Saranga Pg for Gents",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.926341,
+      77.6718626
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/348107359",
+    "source_fetched_at": "2026-12-25T19:43:43.103734+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-348140608",
+    "name": "Lotus Premium PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9274222,
+      77.6709328
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/348140608",
+    "source_fetched_at": "2026-12-25T19:43:43.103738+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-348169804",
+    "name": "Yeti PG for Gents",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.925478,
+      77.6715379
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/348169804",
+    "source_fetched_at": "2026-12-25T19:43:43.103741+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-348182237",
+    "name": "Castor Co-Living",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9211754,
+      77.6530027
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/348182237",
+    "source_fetched_at": "2026-12-25T19:43:43.103744+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-348199722",
+    "name": "Sri Sapthagiri PG For Ladies",
+    "city": "Bengaluru",
+    "area": "9th Main Rd, BTM 2nd Stage, BTM Layout",
+    "coords": [
+      12.9143588,
+      77.6072394
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/348199722",
+    "source_fetched_at": "2026-12-25T19:43:43.103746+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-348465996",
+    "name": "Brindavan PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9135283,
+      77.6134587
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/348465996",
+    "source_fetched_at": "2026-12-25T19:43:43.103748+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-348576007",
+    "name": "Vasantha Bhavan PG for Gents",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9311445,
+      77.6072326
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/348576007",
+    "source_fetched_at": "2026-12-25T19:43:43.103750+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-348949554",
+    "name": "SNS Luxury PG",
+    "city": "Bengaluru",
+    "area": "Pattandur Agrahara Road",
+    "coords": [
+      12.9797977,
+      77.7337859
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/348949554",
+    "source_fetched_at": "2026-12-25T19:43:43.103757+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-530606743",
+    "name": "KJU PG Block",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      13.057864,
+      77.6422984
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/530606743",
+    "source_fetched_at": "2026-12-25T19:43:43.103759+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-609993410",
+    "name": "Apple PG for Gents",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9233659,
+      77.673921
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/609993410",
+    "source_fetched_at": "2026-12-25T19:43:43.103762+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-609993412",
+    "name": "Cozy Rooms Men's Premium PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9229659,
+      77.6741967
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/609993412",
+    "source_fetched_at": "2026-12-25T19:43:43.103764+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-782089146",
+    "name": "sri sai hitech pg for gents",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      13.0383993,
+      77.6205106
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/782089146",
+    "source_fetched_at": "2026-12-25T19:43:43.103767+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1061038563",
+    "name": "SS Elite Ladies PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9321152,
+      77.6970333
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1061038563",
+    "source_fetched_at": "2026-12-25T19:43:43.103769+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1066848427",
+    "name": "ALNS Co-Living Pg",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.930108,
+      77.6972525
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1066848427",
+    "source_fetched_at": "2026-12-25T19:43:43.103773+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1070107466",
+    "name": "Zolo Lakefront PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9221987,
+      77.6650279
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1070107466",
+    "source_fetched_at": "2026-12-25T19:43:43.103775+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1070818636",
+    "name": "Amaravthi Ladies PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9221567,
+      77.675973
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1070818636",
+    "source_fetched_at": "2026-12-25T19:43:43.103777+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1153852669",
+    "name": "SS Co-Living",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9662312,
+      77.7333062
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1153852669",
+    "source_fetched_at": "2026-12-25T19:43:43.103779+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1184934124",
+    "name": "Queenhills PG Road",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.982266,
+      77.7514761
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1184934124",
+    "source_fetched_at": "2026-12-25T19:43:43.103781+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1206567734",
+    "name": "Sri Srinivasa PG for Gents",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9249041,
+      77.6957958
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1206567734",
+    "source_fetched_at": "2026-12-25T19:43:43.103783+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1212554480",
+    "name": "ADIKAA CO-LIVING (PG)",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9257831,
+      77.6704881
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1212554480",
+    "source_fetched_at": "2026-12-25T19:43:43.103785+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1212554487",
+    "name": "Anvith PG for ladies",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9271117,
+      77.6701936
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1212554487",
+    "source_fetched_at": "2026-12-25T19:43:43.103787+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1212554488",
+    "name": "Sri Sai Manasa PG for Ladies",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9269744,
+      77.670149
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1212554488",
+    "source_fetched_at": "2026-12-25T19:43:43.103790+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1212554504",
+    "name": "Oxygen PG for Ladies",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9253058,
+      77.6693547
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1212554504",
+    "source_fetched_at": "2026-12-25T19:43:43.103793+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1212566051",
+    "name": "ELEV8 Co-Living",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9253468,
+      77.6714932
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1212566051",
+    "source_fetched_at": "2026-12-25T19:43:43.103795+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1212566058",
+    "name": "Pro4 Co-Living PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9268886,
+      77.6715706
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1212566058",
+    "source_fetched_at": "2026-12-25T19:43:43.103798+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1219342632",
+    "name": "SLNS PG for Ladies",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9274287,
+      77.6722257
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1219342632",
+    "source_fetched_at": "2026-12-25T19:43:43.103800+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1219342633",
+    "name": "Krish PG for Gents",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.927536,
+      77.6722602
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1219342633",
+    "source_fetched_at": "2026-12-25T19:43:43.103802+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1219342652",
+    "name": "Elite Premium PG Gents",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9281196,
+      77.6711902
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1219342652",
+    "source_fetched_at": "2026-12-25T19:43:43.103804+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1219342654",
+    "name": "Ravindra PG for Ladies",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9276824,
+      77.6712365
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1219342654",
+    "source_fetched_at": "2026-12-25T19:43:43.103806+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1219342655",
+    "name": "Sthira PG For Ladies",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9277052,
+      77.6713924
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1219342655",
+    "source_fetched_at": "2026-12-25T19:43:43.103809+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1227075554",
+    "name": "Sai Vasavi Gents PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9221843,
+      77.6646312
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1227075554",
+    "source_fetched_at": "2026-12-25T19:43:43.103812+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1257687963",
+    "name": "Lokesh Pg",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9276884,
+      77.6894975
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1257687963",
+    "source_fetched_at": "2026-12-25T19:43:43.103815+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1257688044",
+    "name": "Jayalakshmi Luxury PG for Gents",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9288886,
+      77.6783863
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1257688044",
+    "source_fetched_at": "2026-12-25T19:43:43.103817+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1257688050",
+    "name": "Goodwill Co-living Pg",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.929123,
+      77.678703
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1257688050",
+    "source_fetched_at": "2026-12-25T19:43:43.103819+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1274352559",
+    "name": "Sai Moksha PG - Coliving",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9642551,
+      77.7226496
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1274352559",
+    "source_fetched_at": "2026-12-25T19:43:43.103822+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1344974273",
+    "name": "Hello World Adobe PG",
+    "city": "Bengaluru",
+    "area": "Chawdeshri Layouts Road",
+    "coords": [
+      12.925304,
+      77.6969163
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1344974273",
+    "source_fetched_at": "2026-12-25T19:43:43.103824+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1345388579",
+    "name": "Hi Fi Co-Living Pg",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9278944,
+      77.6953091
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1345388579",
+    "source_fetched_at": "2026-12-25T19:43:43.103826+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1365977756",
+    "name": "Corner Casa Coliving",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9262796,
+      77.6737406
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1365977756",
+    "source_fetched_at": "2026-12-25T19:43:43.103830+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1366166764",
+    "name": "Ushodaya New Gents PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9270618,
+      77.6743198
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1366166764",
+    "source_fetched_at": "2026-12-25T19:43:43.103832+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1366554284",
+    "name": "Brindavan PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.927899,
+      77.6729711
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1366554284",
+    "source_fetched_at": "2026-12-25T19:43:43.103834+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1366567527",
+    "name": "Sri Raama PG for Ladies",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9261209,
+      77.670519
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1366567527",
+    "source_fetched_at": "2026-12-25T19:43:43.103836+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1366762774",
+    "name": "AA Epsilon Premium Best Coliving Pg",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9252475,
+      77.6726417
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1366762774",
+    "source_fetched_at": "2026-12-25T19:43:43.103839+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1366762775",
+    "name": "Feb 30 Daffodil Co-Living Pg",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9253862,
+      77.6726872
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1366762775",
+    "source_fetched_at": "2026-12-25T19:43:43.103842+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1366762776",
+    "name": "Feb 30 Marigold Coliving Pg",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9255184,
+      77.6727372
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1366762776",
+    "source_fetched_at": "2026-12-25T19:43:43.103844+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1368219742",
+    "name": "Paradise Studio Rooms pg for ladies",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9260163,
+      77.6758123
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1368219742",
+    "source_fetched_at": "2026-12-25T19:43:43.103846+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1368377112",
+    "name": "SNS PG For Ladies",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9265147,
+      77.6713486
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1368377112",
+    "source_fetched_at": "2026-12-25T19:43:43.103849+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1371158696",
+    "name": "CSR Stay Inn PG for Ladies",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.924281,
+      77.6749139
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1371158696",
+    "source_fetched_at": "2026-12-25T19:43:43.103851+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1464903977",
+    "name": "Raghavendra We Live PG for Gents",
+    "city": "Bengaluru",
+    "area": "Signrolli Rayan Road",
+    "coords": [
+      12.9799536,
+      77.7349469
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1464903977",
+    "source_fetched_at": "2026-12-25T19:43:43.103853+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1464903979",
+    "name": "Sri Guru PG for Gents",
+    "city": "Bengaluru",
+    "area": "Signrolli Rayan Road",
+    "coords": [
+      12.9798971,
+      77.7351556
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1464903979",
+    "source_fetched_at": "2026-12-25T19:43:43.103855+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1464903980",
+    "name": "AA CoLiving PG",
+    "city": "Bengaluru",
+    "area": "Area not supplied",
+    "coords": [
+      12.9816193,
+      77.7334901
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1464903980",
+    "source_fetched_at": "2026-12-25T19:43:43.103857+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-11591554872",
+    "name": "Nikhil PG",
+    "city": "Gurugram",
+    "area": "Area not supplied",
+    "coords": [
+      28.44843,
+      77.0707433
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/11591554872",
+    "source_fetched_at": "2026-12-25T19:43:49.052044+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-11902799314",
+    "name": "Nikhil PG",
+    "city": "Gurugram",
+    "area": "Area not supplied",
+    "coords": [
+      28.4480901,
+      77.0707417
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/11902799314",
+    "source_fetched_at": "2026-12-25T19:43:49.052065+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-13455859202",
+    "name": "Amairah PG",
+    "city": "Gurugram",
+    "area": "Area not supplied",
+    "coords": [
+      28.490744,
+      77.0706063
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/13455859202",
+    "source_fetched_at": "2026-12-25T19:43:49.052071+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-13455865501",
+    "name": "Amairah PG",
+    "city": "Gurugram",
+    "area": "Area not supplied",
+    "coords": [
+      28.490744,
+      77.0706063
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/13455865501",
+    "source_fetched_at": "2026-12-25T19:43:49.052074+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-13586188501",
+    "name": "Sewak PG for Girls",
+    "city": "Gurugram",
+    "area": "Area not supplied",
+    "coords": [
+      28.4829107,
+      77.0613167
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/13586188501",
+    "source_fetched_at": "2026-12-25T19:43:49.052076+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-13760327101",
+    "name": "Stay Home PG",
+    "city": "Gurugram",
+    "area": "Area not supplied",
+    "coords": [
+      28.4206638,
+      77.0358318
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/13760327101",
+    "source_fetched_at": "2026-12-25T19:43:49.052079+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-151993474",
+    "name": "PG, Girls Hostel, GM11",
+    "city": "Gurugram",
+    "area": "l25",
+    "coords": [
+      28.4815027,
+      77.0741619
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/151993474",
+    "source_fetched_at": "2026-12-25T19:43:49.052082+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-349818173",
+    "name": "Sunrise PG",
+    "city": "Gurugram",
+    "area": "Samaspur Main Road",
+    "coords": [
+      28.4285014,
+      77.0655687
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/349818173",
+    "source_fetched_at": "2026-12-25T19:43:49.052085+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-418558568",
+    "name": "Dadar PG",
+    "city": "Gurugram",
+    "area": "Area not supplied",
+    "coords": [
+      28.4278574,
+      77.0653272
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/418558568",
+    "source_fetched_at": "2026-12-25T19:43:49.052087+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1210965478",
+    "name": "Downtown PG",
+    "city": "Gurugram",
+    "area": "Samaspur Main Road",
+    "coords": [
+      28.4286733,
+      77.0656652
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1210965478",
+    "source_fetched_at": "2026-12-25T19:43:49.052089+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-11215970326",
+    "name": "Ambitious PG",
+    "city": "Delhi",
+    "area": "Area not supplied",
+    "coords": [
+      28.6293935,
+      77.2729733
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": true
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/11215970326",
+    "source_fetched_at": "2026-12-25T19:43:57.707137+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-11949214777",
+    "name": "Krishna Regency Hotel & PG",
+    "city": "Delhi",
+    "area": "Area not supplied",
+    "coords": [
+      28.5834689,
+      77.0710452
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/11949214777",
+    "source_fetched_at": "2026-12-25T19:43:57.707161+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-13002028016",
+    "name": "PG For Girls",
+    "city": "Delhi",
+    "area": "Lajpat Nagar 4",
+    "coords": [
+      28.5635985,
+      77.2366287
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/13002028016",
+    "source_fetched_at": "2026-12-25T19:43:57.707167+00:00",
+    "osm_data_timestamp": "2026-12-25T19:41:49Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-5519033258",
+    "name": "Venky PG",
+    "city": "Pune",
+    "area": "Marunji Road",
+    "coords": [
+      18.5950211,
+      73.7325957
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/5519033258",
+    "source_fetched_at": "2026-12-25T19:44:03.290929+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-5519033983",
+    "name": "Asraya PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5947156,
+      73.732584
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/5519033983",
+    "source_fetched_at": "2026-12-25T19:44:03.290952+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-10679726295",
+    "name": "Smita PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5957982,
+      73.7639135
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": true
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/10679726295",
+    "source_fetched_at": "2026-12-25T19:44:03.290956+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-10716452957",
+    "name": "Blessing PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5802419,
+      73.7236095
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/10716452957",
+    "source_fetched_at": "2026-12-25T19:44:03.290959+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-10716466035",
+    "name": "Petals PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5791538,
+      73.7236586
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/10716466035",
+    "source_fetched_at": "2026-12-25T19:44:03.290962+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-10725397639",
+    "name": "Zolo Encore Co-Living PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5863521,
+      73.7421085
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/10725397639",
+    "source_fetched_at": "2026-12-25T19:44:03.290965+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-10727010717",
+    "name": "Balaji PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5982562,
+      73.764358
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/10727010717",
+    "source_fetched_at": "2026-12-25T19:44:03.290972+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-10727277995",
+    "name": "Mauli PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5978008,
+      73.7646377
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/10727277995",
+    "source_fetched_at": "2026-12-25T19:44:03.290976+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-10727278001",
+    "name": "Balaji PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5979032,
+      73.7651358
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/10727278001",
+    "source_fetched_at": "2026-12-25T19:44:03.290978+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-10727278002",
+    "name": "Gurudatta PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5979409,
+      73.7643817
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/10727278002",
+    "source_fetched_at": "2026-12-25T19:44:03.290981+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-10727278003",
+    "name": "Mauli PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5978165,
+      73.7641114
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/10727278003",
+    "source_fetched_at": "2026-12-25T19:44:03.290983+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-10727278004",
+    "name": "Om Shiv Sai PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5979393,
+      73.7642128
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/10727278004",
+    "source_fetched_at": "2026-12-25T19:44:03.290986+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-11124379987",
+    "name": "Grand Regency PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.588118,
+      73.7413119
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/11124379987",
+    "source_fetched_at": "2026-12-25T19:44:03.290989+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-11126426277",
+    "name": "Bhakti PG Apartment",
+    "city": "Pune",
+    "area": "Sakhare Vasti Road",
+    "coords": [
+      18.5850505,
+      73.7401921
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": true
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/11126426277",
+    "source_fetched_at": "2026-12-25T19:44:03.290991+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-11126428647",
+    "name": "Thakur PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5852341,
+      73.7408325
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/11126428647",
+    "source_fetched_at": "2026-12-25T19:44:03.290994+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-11473008553",
+    "name": "CherryBerry PG Services",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5648147,
+      73.8041514
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/11473008553",
+    "source_fetched_at": "2026-12-25T19:44:03.290997+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-12422411570",
+    "name": "Kohinoor PG",
+    "city": "Pune",
+    "area": "Kohinoor PG, Mukai Nagar, Hinjewadi Phase 1",
+    "coords": [
+      18.595002,
+      73.7327927
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": true
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/12422411570",
+    "source_fetched_at": "2026-12-25T19:44:03.291001+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-12722732802",
+    "name": "Shree Vaishnavi Devi PG",
+    "city": "Pune",
+    "area": "Balewadi Gaon Road",
+    "coords": [
+      18.576582,
+      73.7804868
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/12722732802",
+    "source_fetched_at": "2026-12-25T19:44:03.291005+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-12863148712",
+    "name": "Harita Comfort Inn PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5691825,
+      73.7784519
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/12863148712",
+    "source_fetched_at": "2026-12-25T19:44:03.291007+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-12863148733",
+    "name": "Sunshine Paradise PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5693761,
+      73.7793661
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/12863148733",
+    "source_fetched_at": "2026-12-25T19:44:03.291010+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-12974539402",
+    "name": "Youthville Co-Living PG (Balewadi 1)",
+    "city": "Pune",
+    "area": "Balewadi High Street",
+    "coords": [
+      18.5749433,
+      73.7753443
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": true
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/12974539402",
+    "source_fetched_at": "2026-12-25T19:44:03.291013+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-13519341929",
+    "name": "Mokhshitha Reddy Studio Rooms PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5922722,
+      73.743225
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/13519341929",
+    "source_fetched_at": "2026-12-25T19:44:03.291016+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-13982374808",
+    "name": "SSR PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5789616,
+      73.7340539
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": true
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/13982374808",
+    "source_fetched_at": "2026-12-25T19:44:03.291019+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-13983781392",
+    "name": "Shri Lakshmi Venkateswara PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5791738,
+      73.734341
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": true
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/13983781392",
+    "source_fetched_at": "2026-12-25T19:44:03.291022+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-node-14069055404",
+    "name": "SLN Reddy's PG",
+    "city": "Pune",
+    "area": "Lane 10",
+    "coords": [
+      18.558076,
+      73.9533989
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/node/14069055404",
+    "source_fetched_at": "2026-12-25T19:44:03.291025+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-359543677",
+    "name": "Nexin pg",
+    "city": "Pune",
+    "area": "Thakkar Chowk Manan Road",
+    "coords": [
+      18.5812082,
+      73.731676
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/359543677",
+    "source_fetched_at": "2026-12-25T19:44:03.291028+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-359699881",
+    "name": "Shree Venkatapadmavati PG Men and Women",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5891977,
+      73.7389003
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/359699881",
+    "source_fetched_at": "2026-12-25T19:44:03.291031+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-359706224",
+    "name": "narshimha pg",
+    "city": "Pune",
+    "area": "tujha bhawani nagar",
+    "coords": [
+      18.5664112,
+      73.9482771
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/359706224",
+    "source_fetched_at": "2026-12-25T19:44:03.291033+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-359751924",
+    "name": "GVR Vaishnavi PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5625222,
+      73.9491885
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/359751924",
+    "source_fetched_at": "2026-12-25T19:44:03.291036+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1162002503",
+    "name": "New Shree 9 PG",
+    "city": "Pune",
+    "area": "Sakhare Vasti Road",
+    "coords": [
+      18.585566,
+      73.7408051
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1162002503",
+    "source_fetched_at": "2026-12-25T19:44:03.291039+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1162003924",
+    "name": "Hello World Elite PG",
+    "city": "Pune",
+    "area": "Sakhare Vasti Road",
+    "coords": [
+      18.5859442,
+      73.7407647
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1162003924",
+    "source_fetched_at": "2026-12-25T19:44:03.291042+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1206213173",
+    "name": "Bandal Heights (Shri Balaji PG)",
+    "city": "Pune",
+    "area": "Patil Nagar, Balewadi",
+    "coords": [
+      18.58146,
+      73.7622609
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1206213173",
+    "source_fetched_at": "2026-12-25T19:44:03.291044+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1368613054",
+    "name": "Deshmukh PG 3",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5511396,
+      73.944915
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1368613054",
+    "source_fetched_at": "2026-12-25T19:44:03.291046+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1389330214",
+    "name": "Sai Garuda PG",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.5691395,
+      73.7776209
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1389330214",
+    "source_fetched_at": "2026-12-25T19:44:03.291049+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  },
+  {
+    "id": "osm-way-1467687772",
+    "name": "Savitri Working Women's Hostel",
+    "city": "Pune",
+    "area": "Area not supplied",
+    "coords": [
+      18.565879,
+      73.7742209
+    ],
+    "rent": null,
+    "room_type": null,
+    "gender": null,
+    "amenities": {
+      "wifi": null
+    },
+    "nearby": {},
+    "deposit": null,
+    "source": "OpenStreetMap · ODbL",
+    "source_url": "https://www.openstreetmap.org/way/1467687772",
+    "source_fetched_at": "2026-12-25T19:44:03.291051+00:00",
+    "osm_data_timestamp": "2026-12-25T19:42:51Z",
+    "is_demo": false,
+    "notes": "Name-matched OpenStreetMap prospect only. Verify it is a PG, and confirm availability, price and facilities directly."
+  }
+]
