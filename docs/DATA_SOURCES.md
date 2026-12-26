@@ -69,3 +69,20 @@ Five bounded Overpass queries completed successfully using 5 km radii around the
 | Total | 173 | 111 | 282 | 300 | 582 |
 
 Reproduce with bounded opt-in collection: `python scripts/import_osm.py --city Hyderabad --city Bengaluru --city Gurugram --city Delhi --city Pune --radius-km 5 --additional`. Do not schedule unbounded public Overpass requests; snapshot content changes over time. All mapped records have a computed distance to nearest retrieved metro station, not confirmed route distance or an amenity guarantee. No verified prices or availability have been added.
+
+### Neighborhood feature expansion (27 December 2026)
+
+Retrieved 1,882 raw named OSM POI rows from five bounded 2.5 km queries near the existing office hubs, with a 4-second delay between city requests. Sanitized to 1,870 city-POI rows (Delhi/Gurugram may overlap; not unique national venues). Kept only names, OSM IDs, coordinates and allowed categories; excluded private-access, disused and invalid records. No phone numbers, reviews, ratings or exact personal addresses.
+
+| City | Accepted POI rows |
+| --- | ---: |
+| Hyderabad | 188 |
+| Bengaluru | 457 |
+| Gurugram | 212 |
+| Delhi | 706 |
+| Pune | 307 |
+| Total | 1,870 |
+
+137 existing mapped PG prospects now have at least one additional neighborhood feature: grocery 137, café 137, park 137, gym 135, mall 126, nightclub 67. These are **not 1,870 new PGs**. The 582 base PG count and fictional 75-record demo remain unchanged. The pipeline uses the nearest retrieved point within 2.5 km only for properties within 2 km of sampled hubs. It does not infer absence when no POI is returned. New owner offers and approved coordinate corrections are re-enriched, and old coordinate-derived features are discarded. The UI exposes OSM source links. Distances are straight-line calculations and not travel-time or venue-status guarantees.
+
+Reproduce with `python scripts/import_neighborhood.py` (opt-in bounded requests) or `--from-dir /path/to/authorized-raw-overpass-exports`. Inspect licenses and quality before committing updated snapshots. Keep ODbL snapshots separate from private owner data.

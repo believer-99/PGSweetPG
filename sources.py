@@ -31,9 +31,47 @@ def enrich_metro(row,metro):
     nearest,fetched=min(available.values(),key=lambda item:(haversine(row['coords'],item[0]['coords']),item[0]['id']))
     dist=round(haversine(row['coords'],nearest['coords']),3)
     return {**row,'nearby':{**row.get('nearby',{}),'metro':dist},
-            'nearby_evidence':{'metro':{'name':nearest['name'],'source':'Wikidata · CC0',
+            'nearby_evidence':{**row.get('nearby_evidence',{}),'metro':{'name':nearest['name'],'source':'Wikidata · CC0',
                 'source_url':'https://www.wikidata.org/wiki/'+nearest['id'],'fetched_at':fetched,
                 'method':'Nearest among retrieved metro coordinates; straight-line distance. Operational status unverified.'}}}
+
+@lru_cache(maxsize=8)
+def neighborhood(city):
+    return read('poi_osm_'+city.lower()+'.json',{})
+
+def enrich_neighborhood(row):
+    """Join nearest *retrieved* public POI by category in a bounded snapshot.
+    Missing POIs mean unknown, not absence; use only near sampled hubs.
+    """
+    coords=row.get('coords')
+    if not coords:return row
+    names=['Delhi','Gurugram'] if row['city'] in ('Delhi','Gurugram') else [row['city']]
+    nearest={}
+    seen=set()
+    for city in names:
+        snapshot=neighborhood(city)
+        hubs=snapshot.get('hubs',[])
+        if not hubs or min(haversine(coords,h) for h in hubs)>2.0:continue
+        for point in snapshot.get('records',[]):
+            if point['id'] in seen:continue
+            seen.add(point['id'])
+            dist=haversine(coords,point['p'])
+            if dist>2.5:continue
+            for cat in point['c']:
+                old=nearest.get(cat)
+                if old is None or (dist,point['id'])<(old[0],old[1]['id']):
+                    nearest[cat]=(dist,point,snapshot.get('osm_data_timestamp'))
+    if not nearest:return row
+    return {**row,'nearby':{**row.get('nearby',{}),**{k:round(v[0],3) for k,v in nearest.items()}},
+            'nearby_evidence':{**row.get('nearby_evidence',{}),**{k:{'name':v[1]['n'],'source':'OpenStreetMap · ODbL',
+              'source_url':'https://www.openstreetmap.org/'+v[1]['id'],'fetched_at':v[2],
+              'method':'Nearest retrieved named POI within 2.5 km; straight-line, coverage and status unverified.'} for k,v in nearest.items()}}}
+
+def enrich_location(row,metro):
+    # A corrected position must not retain the previous coordinate-derived evidence.
+    previous=row.get('nearby_evidence',{})
+    row={**row,'nearby':{k:v for k,v in row.get('nearby',{}).items() if k not in previous},'nearby_evidence':{}}
+    return enrich_neighborhood(enrich_metro(row,metro))
 
 def registry_record(row):
     return {'id':row['id'],'name':row['name'],'city':'Bengaluru','area':row['ward'],'coords':None,
@@ -78,7 +116,7 @@ def load(mode):
         rows=combine(list(osm.values()),metro,read('registry_bengaluru.json',{}))[0]
         # Keep independently licensed sources as separate snapshots. An identical
         # name alone is insufficient evidence that two listings are one business.
-        return rows+[enrich_metro(r,metro) for r in read('overture.json',[])]
+        return [enrich_neighborhood(r) for r in rows+[enrich_metro(r,metro) for r in read('overture.json',[])]]
     raise ValueError('Unsupported mode')
 
 @lru_cache(maxsize=1)
@@ -93,4 +131,6 @@ def summary():
             'candidate_links':sum('registry_evidence' in r for r in rows),
             'mapped_count':sum(bool(r['coords']) for r in rows),
             'metro_enriched':sum('metro' in r.get('nearby_evidence',{}) for r in rows),
-            'metro_city_rows':{city:len(v['stations']) for city,v in metro.items()}}
+            'metro_city_rows':{city:len(v['stations']) for city,v in metro.items()},
+            'poi_city_rows':{city:len(neighborhood(city).get('records',[])) for city in metro},
+            'poi_enriched':sum(any(k!='metro' for k in r.get('nearby_evidence',{})) for r in rows)}

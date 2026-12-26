@@ -93,7 +93,7 @@ def normalize(public,today_date=None):
 
 async def listings():
     records,ok=await snapshot();metro=sources.read('metro_wikidata.json',{})
-    return [sources.enrich_metro(row,metro) for r in records if (row:=normalize(r))],ok
+    return [sources.enrich_location(row,metro) for r in records if (row:=normalize(r))],ok
 
 @router.post('/register')
 async def register(req:Register,request:Request,response:Response):

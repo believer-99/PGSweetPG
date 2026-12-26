@@ -101,7 +101,7 @@ def apply(rows,public_facts,today=None):
             # a current fact. It must not silently restore a conflicting older base value.
             if k in AMENITIES: current['amenities'][k]=None if stale else v
             else: current[k]=None if stale else v
-        if 'coords' in changes and current.get('coords'): current=sources.enrich_metro(current,metro or {})
+        if 'coords' in changes and current.get('coords'): current=sources.enrich_location(current,metro or {})
         result.append(current)
     return result
 
