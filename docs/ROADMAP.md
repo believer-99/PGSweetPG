@@ -14,7 +14,8 @@ Status legend: [x] implemented in MVP; [ ] future or unverified. A checked box d
 - [x] Compare candidates and adapt preference weights from pairwise feedback.
 - [x] Source links, ODbL attribution, clear distinction between synthetic data and real map prospects.
 - [x] Automated ranking and API tests.
-- [ ] End-to-end browser test, including mobile.
+- [x] End-to-end browser smoke test and CI workflow implemented.
+- [ ] Confirm hosted CI run and full end-to-end check results.
 - [ ] Live LLM provider validation.
 - [ ] Public deployment and domain configuration.
 
@@ -33,6 +34,7 @@ Status legend: [x] implemented in MVP; [ ] future or unverified. A checked box d
 - [ ] Add grounded, source-cited review and property Q&A only when appropriate evidence is available.
 
 ## Deployment
-- [ ] Choose free-tier deployment after repository and functional validation.
+- [x] Vercel FastAPI deployment path documented (personal/non-commercial Hobby tier).
+- [ ] Import GitHub repo into Vercel, deploy and verify live URL.
 - [ ] Configure secrets server-side; protect API against abuse before exposing public endpoints.
 - [ ] Consider `pgsweetpg.ash99.dev` as a subdomain; do not modify DNS records without confirming the provider and deployment instructions.

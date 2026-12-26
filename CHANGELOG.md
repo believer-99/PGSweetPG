@@ -9,8 +9,11 @@
 - Property details, shortlist, and pairwise feedback that adjusts ranking weights.
 - FastAPI backend, bundled Leaflet frontend, automated backend and API tests.
 
+- Local environment setup guide, GitHub Actions and deterministic Chromium smoke checks.
+- Python 3.12 deployment configuration and `/api/health`; Vercel import and DNS instructions.
+
 ### Known limitations
 - Real rents, room availability, reviews and photos are not yet verified; mapped prospects are not confirmed inventory.
 - Straight-line distances only; no traffic estimates or live commute routing.
 - LLM integration requires a key and has not been tested with live credentials.
-- Browser workflow still needs end-to-end validation and deployment remains pending.
+- CI execution and deployed browser validation must be confirmed; deployment and DNS remain pending.

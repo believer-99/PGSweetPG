@@ -2,9 +2,11 @@
 
 A map-first, personalized discovery prototype for Hyderabad, Bengaluru, Gurugram, Delhi and Pune. It is a runnable local research application, not a live accommodation marketplace.
 
-## Run (Python 3.10+)
+## Run locally (Python 3.12 recommended)
 
 ```bash
+git clone https://github.com/believer-99/PGSweetPG.git
+cd PGSweetPG
 python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -57,7 +59,7 @@ Research hypothesis: uncertainty-aware preference learning improves top-k satisf
 - `scripts/`: repeatable demo generation and authorized OSM import.
 - `tests/`: unit tests.
 
-Run tests: `python -m unittest discover -s tests -v`.
+Run tests: `python -m unittest discover -s tests -v`. GitHub Actions and the Chromium smoke test are configured. See [local setup, CI, deployment and custom-domain guide](docs/DEPLOYMENT.md) for more details.
 
 ## Deliberate limitations / next steps
 
@@ -66,4 +68,4 @@ Run tests: `python -m unittest discover -s tests -v`.
 - No address geocoder; select common business hubs or place a point on the map.
 - No login, durable session persistence, booking, payment, owner outreach or automated scraping of restricted sites.
 - Optional LLM query extraction, not a general conversational agent. Research ranking is an interpretable baseline; real preference data and training/evaluation are next.
-- Local prototype only; not production hardened, deployment not included.
+- Prototype only; not production hardened. Vercel deployment and domain setup are documented, but hosting status must be verified separately.
