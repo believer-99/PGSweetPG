@@ -21,6 +21,10 @@
 - Licensed historical Bengaluru trade-license sample (300 candidates) and Wikidata metro distances for map prospects.
 - Active pair selection, projected pairwise learning, per-feature score explanations, and reproducible synthetic ranking benchmark.
 
+- Standardized PGSweetPG capitalization; nonmodal assistant dock with synchronized ranked results, map controls and explicit top-N/focus/sort actions.
+- Optional Supabase Auth, RLS-scoped private profiles, remembered query/result history and durable shortlist; migrations and setup guide.
+- Added Overture Places import adapter and data/API licensing feasibility documentation (no Overture snapshot retrieved in the workspace).
+
 ### Known limitations
 - Real rents, room availability, reviews and photos are not yet verified; mapped prospects are not confirmed inventory.
 - Straight-line distances only; no traffic estimates or live commute routing.

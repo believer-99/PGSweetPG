@@ -29,3 +29,28 @@ python scripts/import_registry.py /tmp/trade-license.csv.gz
 ```
 
 Archive SHA-256 recorded in the snapshot metadata. A different upstream snapshot can change counts. The importer does not publish full addresses, license payments or private applicant data. Data lives in separate JSON snapshots. The runtime join respects unknown fields, does not geocode historical business names, retains source URLs and does not infer a current license or rent. Use the data license/attribution notices in [data/NOTICE.md](../data/NOTICE.md). For production, obtain opt-in owner feeds or explicitly licensed listing offers and establish a review workflow before claiming accuracy or availability.
+
+## Next-source feasibility (27 December 2026)
+
+| Source | Appropriate use | Decision |
+|---|---|---|
+| [Overture Maps Places](https://docs.overturemaps.org/guides/places/) | Additional downloadable business/POI names, coordinates, categories and source IDs; Places theme is CDLA Permissive 2.0 / Apache 2.0. | Suitable for a separately licensed snapshot. Not a dedicated PG offer or price feed. Implemented conservative GeoJSON importer. |
+| [Google Places API (New)](https://developers.google.com/maps/documentation/places/web-service/overview) | Live, licensed text/nearby searches and details (names, business status, contact, reviews, photos where available); separate Google Maps API key/billing from Gemini. | Not a bulk dataset for our Leaflet map: [Google policies](https://developers.google.com/maps/documentation/places/web-service/policies) require Google Maps for map display of Places results, restrict storage/derived content and require attribution. Place IDs can be stored under the exception. A separate compliant Google-powered view could be added if cost/terms are accepted. No Google scraping, no copied reviews, no use of Google content for training. |
+| [Justdial](https://www.justdial.com/Terms-Of-Use) | Relevant PG/Hostel directory; request direct licensed partner data access. | No publicly documented general listing-reuse API verified. Its [robots.txt](https://www.justdial.com/robots.txt) excludes internal API paths for general crawlers. Public availability is not a redistribution license; no scraping or third-party scraper vendors. |
+| [Mappls](https://developer.mappls.com/mapping/Place-Search/) | India-focused POI search, nearby and place details APIs. | API credentials/plan and rights to store, re-display and derive features would need agreement with provider. No ingestion without permission. |
+| Housing.com, Magicbricks, NoBroker, Stanza Living, Zolo and independent PG sites | Potentially rich rent/sharing/amenity/photos but verify current terms and get written partner feed or owner authorization. | No permission established for bulk collection/republication. Do not treat third-party scrape datasets or publicly visible pages as licensed. |
+| Owner-submitted/opt-in feeds | Authoritative offer-level rent by occupancy, deposit, meal policy, amenities, photos with consent, current availability, last verified time. | Highest-value next step. Build an owner intake and moderation workflow. Preserve per-field evidence, timestamps, source and permission; do not manufacture absent values. |
+
+The [India price sheet](https://developers.google.com/maps/billing-and-pricing/pricing-india) currently lists 35,000 monthly no-charge requests for eligible India Text Search Pro SKU, then tiered charges ($9.60 per 1,000 up to its stated tier); higher-field masks may trigger other SKUs, billing eligibility and quotas matter, and prices can change. Use API restrictions, usage quotas and billing alerts before even testing. The free cap is not permission to redistribute the data. No Google API key or paid service was activated.
+
+### Prepared Overture importer
+
+Tested the official `overturemaps` client against the 2026-12-16.0 Places release for a small Hyderabad catchment (longitude 78.33–78.40, latitude 17.41–17.48). The workspace could not resolve Overture's S3 endpoint, so no new real Overture data was downloaded and the deployed counts remain unchanged. An export obtained via the documented official client can be imported locally:
+
+```bash
+python -m pip install overturemaps
+overturemaps download --release 2026-12-16.0 --bbox=78.33,17.41,78.40,17.48 -f geojson --type=place -o /tmp/pgsweetpg-hyderabad.geojson
+python scripts/import_overture.py /tmp/pgsweetpg-hyderabad.geojson --city Hyderabad --release 2026-12-16.0
+```
+
+Repeat bounded areas only as required; inspect candidate quality before committing `data/overture.json`. The importer requires an explicit PG-like name and either clearly accommodation wording or a lodging category, skips out-of-city/closed records, retains source ID/release/category, excludes contacts/ratings/private addresses and leaves rent/availability/amenities unknown. Overture and OSM/BBMP remain separately attributed source snapshots; runtime may display duplicate candidates (identity resolution still needs validation). No Overture record is counted until the real licensed file is imported.

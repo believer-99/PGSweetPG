@@ -13,7 +13,7 @@ pip install -r requirements.txt
 uvicorn main:app --reload
 ```
 
-Open http://127.0.0.1:8000. No API key is needed. Toggle **Open-data prospects** in the header to explore 473 candidate records (173 mapped, 300 historical and unlocated). Use the example queries or click the map to select a custom office location. All five cities contain 15 clearly marked fictional records for testing. Click a property, save it, and use **Shortlist** to compare an automatically suggested informative pair or select two current matches manually and update your ranking weights. The app does not store user sessions across reloads. Leaflet is bundled under its included license; internet access is required for the basemap tiles. Browser tile requests use the OSM standard tile service for modest local interactive use, subject to its policy; configure another licensed tile provider for production. If the basemap is unavailable, pins still plot on the Leaflet map; if Leaflet fails to load there is a schematic offline coordinate view.
+Open http://127.0.0.1:8000. No API key is needed. Toggle **Open-data prospects** in the header to explore 473 candidate records (173 mapped, 300 historical and unlocated). Use the example queries or click the map to select a custom office location. All five cities contain 15 clearly marked fictional records for testing. Click a property, save it, and use **Shortlist** to compare an automatically suggested informative pair or select two current matches manually and update your ranking weights. Guests have session-only shortlist and weights. Optional signed-in profiles can persist saved preferences, queries and shortlisted properties; see [account setup](docs/ACCOUNTS.md). Leaflet is bundled under its included license; internet access is required for the basemap tiles. Browser tile requests use the OSM standard tile service for modest local interactive use, subject to its policy; configure another licensed tile provider for production. If the basemap is unavailable, pins still plot on the Leaflet map; if Leaflet fails to load there is a schematic offline coordinate view.
 
 ### Gemini-powered assistant (optional)
 
@@ -28,7 +28,11 @@ uvicorn main:app --reload
 
 On Vercel, set `GEMINI_API_KEY` and a **private** `AI_ACCESS_CODE` of at least 24 characters in the project's Production Environment Variables, then redeploy. The access code (not the key) unlocks the AI assistant for a browser session. Never commit either secret or embed it in client code. The public app uses the local parser. See [deployment and safety notes](docs/DEPLOYMENT.md).
 
-The model emits a validated preference patch, not listing facts. Unknown office locations require the map picker. The server ranks the active dataset and generates grounded replies with source/unknown-data caveats; follow-up questions modify current filters. An invalid or unavailable model falls back to local rules. Gemini requests are mocked in tests; a real API key and model entitlement must be verified separately. An OpenAI-compatible adapter is also available. Queries and non-coordinate preferences may be transmitted to the configured model provider after unlocking; do not include sensitive details.
+The model emits a validated preference patch and a bounded UI action, not listing facts. The assistant dock can show top-N, restore all matches, highlight/open ranked properties, fit map pins and center on work; the server resolves actions against current results. Manual controls stay accessible while chatting. Unknown office locations require the map picker. The server ranks the active dataset and generates grounded replies with source/unknown-data caveats; follow-up questions modify current filters. An invalid or unavailable model falls back to local rules. Gemini requests are mocked in tests; a real API key and model entitlement must be verified separately. An OpenAI-compatible adapter is also available. Queries and non-coordinate preferences may be transmitted to the configured model provider after unlocking; do not include sensitive details.
+
+## User accounts
+
+Optional Supabase Auth and per-user PostgreSQL storage with RLS: follow [docs/ACCOUNTS.md](docs/ACCOUNTS.md) and apply the migration. Sign-in, saved preferences, shortlist and opt-in search history are implemented; email confirmation/SMTP and a real hosted test require provider setup. Guest mode is unchanged.
 
 ## Data and import
 
@@ -69,6 +73,6 @@ Run tests: `python -m unittest discover -s tests -v`. GitHub Actions and the Chr
 - 473 open-data candidate records shipped, including 173 mapped prospects and 300 historical registry records, but not verified inventory. No real rents, accommodation photos, reviews, or confirmed availability are supplied. The open-map dataset is separate from demo data.
 - No true route or commute-time calculation; all office distances are straight-line. Neighborhood distances in demo are fictional; open-data mode only includes nearest retrieved metro distances.
 - No address geocoder; select common business hubs or place a point on the map.
-- No login, durable session persistence, booking, payment, owner outreach or automated scraping of restricted sites.
+- Guest sessions are not persistent. Optional Supabase auth requires provider setup; no booking, payment, owner outreach or automated scraping of restricted sites.
 - Optional LLM query extraction and grounded conversational filtering, not a general conversational agent. The ranking is interpretable and has a synthetic evaluation; real-user evaluation is next.
 - Prototype only; not production hardened. Vercel deployment and HTTPS on the custom domain were verified on 27 December 2026; ongoing uptime is not guaranteed.

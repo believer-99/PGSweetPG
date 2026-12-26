@@ -72,7 +72,11 @@ def combine(osm,metro,archive):
 def load(mode):
     if mode=='demo': return read('demo.json',[])
     if mode=='live':
-        return combine(read('osm.json',[]),read('metro_wikidata.json',{}),read('registry_bengaluru.json',{}))[0]
+        metro=read('metro_wikidata.json',{})
+        rows=combine(read('osm.json',[]),metro,read('registry_bengaluru.json',{}))[0]
+        # Keep independently licensed sources as separate snapshots. An identical
+        # name alone is insufficient evidence that two listings are one business.
+        return rows+[enrich_metro(r,metro) for r in read('overture.json',[])]
     raise ValueError('Unsupported mode')
 
 @lru_cache(maxsize=1)
@@ -81,6 +85,7 @@ def summary():
     a=read('registry_bengaluru.json',{})
     metro=read('metro_wikidata.json',{}).get('cities',{})
     return {'osm_count':sum(r['source_kind']=='osm' for r in rows),
+            'overture_count':sum(r['source_kind']=='overture' for r in rows),
             'registry_count':sum(r['source_kind']=='registry' for r in rows),
             'registry_imported':len(a.get('records',[])),
             'candidate_links':sum('registry_evidence' in r for r in rows),
