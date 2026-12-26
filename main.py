@@ -1,6 +1,7 @@
 from pathlib import Path
 import json, os
 import llm
+import sources
 from fastapi import FastAPI, HTTPException, Header
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
@@ -12,8 +13,7 @@ app.mount('/static',StaticFiles(directory=ROOT/'static'),name='static')
 
 def listings(mode):
     if mode not in ('demo','live'): raise HTTPException(400,'Unknown data mode')
-    path=ROOT/'data'/('demo.json' if mode=='demo' else 'osm.json')
-    return json.loads(path.read_text()) if path.exists() else []
+    return sources.load(mode)
 
 class Search(BaseModel):
     preferences:dict=Field(default_factory=dict)
@@ -29,11 +29,11 @@ class Feedback(Search):
 def home(): return FileResponse(ROOT/'static/index.html')
 @app.get('/api/health')
 def health():
-    return {'status':'ok','app':'PGSweetPG','version':app.version,'demo_count':len(listings('demo')),'live_count':len(listings('live'))}
+    return {'status':'ok','app':'PGSweetPG','version':app.version,'demo_count':len(listings('demo')),'live_count':len(listings('live')),'sources':sources.summary()}
 
 @app.get('/api/config')
 def config():
-    return {'cities':CITIES,'amenities':AMENITIES,'nearby':NEARBY,'features':FEATURES,'defaults':default_preferences(),'llm_enabled':llm.enabled(),'llm_provider':llm.provider() if llm.enabled() else None,'llm_access_required':llm.access_required(),'map_tile_url':os.getenv('MAP_TILE_URL','https://tile.openstreetmap.org/{z}/{x}/{y}.png'),'map_attribution':os.getenv('MAP_TILE_ATTRIBUTION','© OpenStreetMap contributors'),'live_count':len(listings('live')),'demo_count':len(listings('demo'))}
+    return {'cities':CITIES,'amenities':AMENITIES,'nearby':NEARBY,'features':FEATURES,'defaults':default_preferences(),'llm_enabled':llm.enabled(),'llm_provider':llm.provider() if llm.enabled() else None,'llm_access_required':llm.access_required(),'map_tile_url':os.getenv('MAP_TILE_URL','https://tile.openstreetmap.org/{z}/{x}/{y}.png'),'map_attribution':os.getenv('MAP_TILE_ATTRIBUTION','© OpenStreetMap contributors'),'live_count':len(listings('live')),'demo_count':len(listings('demo')),'sources':sources.summary()}
 
 @app.post('/api/search')
 def search(req:Search):
@@ -64,7 +64,7 @@ class Chat(Parse):
     mode:str='demo'
 
 def grounded_reply(rows,p,mode,changed):
-    prefix='Demo results (fictional).' if mode=='demo' else 'Map prospects (not independently verified).'
+    prefix='Demo results (fictional).' if mode=='demo' else 'Open-data prospects (historical or unverified).'
     lines=[prefix]
     if changed: lines.append('Updated: '+', '.join(changed)+'.')
     if not rows:

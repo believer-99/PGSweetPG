@@ -1,0 +1,89 @@
+"""Source-aware runtime join: preserve original OSM, Wikidata and BBMP snapshots."""
+from functools import lru_cache
+import json
+from pathlib import Path
+import re
+import unicodedata
+
+from engine import haversine
+
+ROOT=Path(__file__).resolve().parent/'data'
+
+def read(name,default):
+    path=ROOT/name
+    return json.loads(path.read_text()) if path.exists() else default
+
+def canonical(s):
+    return ' '.join(re.findall(r'\w+',unicodedata.normalize('NFKC',s or '').casefold()))
+
+def enrich_metro(row,metro):
+    if not row.get('coords'): return row
+    # Delhi/Gurugram catchments overlap; de-duplicate Wikidata identifiers.
+    cities=[row['city']]
+    if row['city'] in ('Delhi','Gurugram'): cities=['Delhi','Gurugram']
+    available={}
+    for city in cities:
+        snapshot=metro.get('cities',{}).get(city,{})
+        for station in snapshot.get('stations',[]):
+            available[station['id']] = (station,snapshot.get('fetched_at'))
+    if not available: return row
+    nearest,fetched=min(available.values(),key=lambda item:(haversine(row['coords'],item[0]['coords']),item[0]['id']))
+    dist=round(haversine(row['coords'],nearest['coords']),3)
+    return {**row,'nearby':{**row.get('nearby',{}),'metro':dist},
+            'nearby_evidence':{'metro':{'name':nearest['name'],'source':'Wikidata · CC0',
+                'source_url':'https://www.wikidata.org/wiki/'+nearest['id'],'fetched_at':fetched,
+                'method':'Nearest among retrieved metro coordinates; straight-line distance. Operational status unverified.'}}}
+
+def registry_record(row):
+    return {'id':row['id'],'name':row['name'],'city':'Bengaluru','area':row['ward'],'coords':None,
+            'rent':None,'deposit':None,'room_type':None,'gender':None,'amenities':{},'nearby':{},
+            'source':'BBMP trade-license archive · ODbL','source_kind':'registry',
+            'source_url':'https://github.com/Vonter/bbmp-trade-license',
+            'application_date':row['application_date'],'is_demo':False,
+            'notes':'Historical PG-category trade application; not proof of current license, venue, availability, price or facilities. Ward only; no map pin.'}
+
+def combine(osm,metro,archive):
+    """Require exact normalized business name AND corroborating locality for auto-link.
+    Unknown or differing localities are never geo-filled using another record.
+    """
+    rows=[enrich_metro({**row,'source_kind':'osm'},metro) for row in osm]
+    keys={}
+    for i,row in enumerate(rows):
+        if row['city']!='Bengaluru' or row['area']=='Area not supplied': continue
+        key=(canonical(row['name']),canonical(row['area']))
+        keys.setdefault(key,[]).append(i)
+    linked=0
+    for raw in archive.get('records',[]):
+        record=registry_record(raw)
+        key=(canonical(record['name']),canonical(record['area']))
+        candidates=keys.get(key,[])
+        if len(candidates)==1:
+            i=candidates[0]
+            # A conservative candidate link, not proof of identity or verification.
+            rows[i]={**rows[i],'registry_evidence':{'source':record['source'],'source_url':record['source_url'],
+                      'application_date':record['application_date'],'ward':record['area'],
+                      'method':'Exact normalized name and locality candidate link; independently unverified.'}}
+            linked+=1
+        else:
+            rows.append(record)
+    return rows,linked
+
+@lru_cache(maxsize=2)
+def load(mode):
+    if mode=='demo': return read('demo.json',[])
+    if mode=='live':
+        return combine(read('osm.json',[]),read('metro_wikidata.json',{}),read('registry_bengaluru.json',{}))[0]
+    raise ValueError('Unsupported mode')
+
+@lru_cache(maxsize=1)
+def summary():
+    rows=load('live')
+    a=read('registry_bengaluru.json',{})
+    metro=read('metro_wikidata.json',{}).get('cities',{})
+    return {'osm_count':sum(r['source_kind']=='osm' for r in rows),
+            'registry_count':sum(r['source_kind']=='registry' for r in rows),
+            'registry_imported':len(a.get('records',[])),
+            'candidate_links':sum('registry_evidence' in r for r in rows),
+            'mapped_count':sum(bool(r['coords']) for r in rows),
+            'metro_enriched':sum('metro' in r.get('nearby_evidence',{}) for r in rows),
+            'metro_city_rows':{city:len(v['stations']) for city,v in metro.items()}}
