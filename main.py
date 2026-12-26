@@ -27,6 +27,10 @@ class Feedback(Search):
 
 @app.get('/')
 def home(): return FileResponse(ROOT/'static/index.html')
+@app.get('/api/health')
+def health():
+    return {'status':'ok','app':'PGSweetPG','version':app.version,'demo_count':len(listings('demo')),'live_count':len(listings('live'))}
+
 @app.get('/api/config')
 def config():
     return {'cities':CITIES,'amenities':AMENITIES,'nearby':NEARBY,'features':FEATURES,'defaults':default_preferences(),'llm_enabled':bool(os.getenv('OPENAI_API_KEY')),'map_tile_url':os.getenv('MAP_TILE_URL','https://tile.openstreetmap.org/{z}/{x}/{y}.png'),'map_attribution':os.getenv('MAP_TILE_ATTRIBUTION','© OpenStreetMap contributors'),'live_count':len(listings('live')),'demo_count':len(listings('demo'))}

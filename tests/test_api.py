@@ -11,6 +11,8 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(self.client.get('/').status_code,200)
         for file in ('app.js','style.css','vendor/leaflet.js','vendor/leaflet.css'):
             self.assertEqual(self.client.get('/static/'+file).status_code,200)
+    def test_health(self):
+        r=self.client.get('/api/health');self.assertEqual(r.status_code,200);d=r.json();self.assertEqual(d['status'],'ok');self.assertEqual(d['demo_count'],75);self.assertEqual(d['live_count'],173)
     def test_config(self):
         r=self.client.get('/api/config').json();self.assertEqual(len(r['cities']),5);self.assertEqual(r['demo_count'],75)
     def test_parse_search_feedback(self):
