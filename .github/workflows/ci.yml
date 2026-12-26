@@ -37,11 +37,12 @@ jobs:
       - name: Ranking and API tests
         run: python -m unittest discover -s tests -v
       - name: JavaScript syntax
-        run: node --check static/app.js && node --check static/account.js && node --check static/contributions.js
+        run: node --check static/app.js && node --check static/account.js && node --check static/contributions.js && node --check static/owners.js
       - name: PostgreSQL authorization and moderation tests
         run: |
           npm ci --prefix tests/sql
           node tests/sql/moderation_rls.mjs
+          node tests/sql/owners_rls.mjs
       - name: Install Chromium
         run: python -m playwright install --with-deps chromium
       - name: Browser smoke tests

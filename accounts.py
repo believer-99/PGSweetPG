@@ -227,7 +227,9 @@ async def delete_history(req:DeleteHistory,request:Request,response:Response):
 async def save_listing(req:SavedListing,request:Request,response:Response):
     token,user=await require_identity(request,response)
     if req.saved:
-        if not any(r['id']==req.listing_id for r in sources.load(req.mode)): raise HTTPException(400,'Listing not found')
+        from facts import listings as current_listings
+        data,_=await current_listings(req.mode)
+        if not any(r['id']==req.listing_id for r in data): raise HTTPException(400,'Listing not found')
         await db('POST','pg_shortlist',token,{'on_conflict':'user_id,listing_id'},{'user_id':user['id'],'listing_id':req.listing_id,'mode':req.mode},'resolution=ignore-duplicates,return=minimal')
     else:
         await db('DELETE','pg_shortlist',token,{'user_id':'eq.'+user['id'],'listing_id':'eq.'+req.listing_id},prefer='return=minimal')

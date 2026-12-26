@@ -12,7 +12,10 @@ import sources
 router=APIRouter(prefix='/api/account/contributions')
 COLUMNS='id,listing_id,field_key,value,observed_on,evidence_type,evidence_note,status,created_at,reviewed_at,review_note'
 
-def base_lookup(): return {r['id']:r for r in sources.load('live')}
+async def base_lookup():
+    from owners import listings
+    approved,_=await listings()
+    return {r['id']:r for r in sources.load('live')+approved}
 
 async def rpc(name,token,body):
     r=await accounts.remote('POST','/rest/v1/rpc/'+name,token,body=body)
@@ -61,7 +64,7 @@ class PairReview(BaseModel):
 @router.post('/submit')
 async def submit(req:Submit,request:Request,response:Response):
     token,user=await accounts.require_identity(request,response)
-    row=base_lookup().get(req.listing_id)
+    row=(await base_lookup()).get(req.listing_id)
     if not row or row.get('is_demo'): raise HTTPException(404,'Select an existing open-data property')
     if req.field not in facts.FIELD_LABELS or not facts.valid_value(req.field,req.value,row['city']): raise HTTPException(400,'Invalid field value or property coordinates outside the supported city')
     today=datetime.now(ZoneInfo('Asia/Kolkata')).date()
@@ -72,8 +75,8 @@ async def submit(req:Submit,request:Request,response:Response):
               'p_observed_on':req.observed_on.isoformat(),'p_evidence_type':req.evidence_type,'p_evidence_note':req.evidence_note.strip()})
     return {'id':rid,'status':'pending'}
 
-def describe(items):
-    lookup=base_lookup()
+async def describe(items):
+    lookup=await base_lookup()
     return [{**item,'listing_name':lookup.get(item['listing_id'],{}).get('name','Unavailable prospect'),
              'city':lookup.get(item['listing_id'],{}).get('city','Unknown'),
              'current_base':(lookup.get(item['listing_id'],{}).get('amenities',{}).get(item['field_key'])
@@ -85,7 +88,7 @@ async def mine(request:Request,response:Response):
     token,user=await accounts.require_identity(request,response)
     items=await accounts.db('GET','pg_contributions',token,
         {'user_id':'eq.'+user['id'],'select':COLUMNS,'order':'created_at.desc','limit':'100'})
-    return {'suggestions':describe(items),'moderator':await is_moderator(token)}
+    return {'suggestions':await describe(items),'moderator':await is_moderator(token)}
 
 @router.post('/queue')
 async def queue(request:Request,response:Response):
@@ -98,7 +101,7 @@ async def queue(request:Request,response:Response):
     # spot conflict or stale observations against both base and published values.
     public,_=await facts.snapshot()
     index={(r['listing_id'],r['field_key']):r for r in public if isinstance(r,dict)}
-    pending=describe(items); history=describe(reviewed)
+    pending=await describe(items); history=await describe(reviewed)
     for item in pending+history:
         f=index.get((item['listing_id'],item['field_key']))
         item['current_public']=({k:f.get(k) for k in ('value','observed_on','approved_at')} if f else None)
@@ -125,7 +128,7 @@ async def candidates(request:Request,response:Response):
 @router.post('/entity-review')
 async def entity_review(req:PairReview,request:Request,response:Response):
     token,_=await require_moderator(request,response)
-    rows=base_lookup()
+    rows=await base_lookup()
     a,b=rows.get(req.left_id),rows.get(req.right_id)
     if not a or not b or a['id']==b['id'] or a['city']!=b['city']: raise HTTPException(400,'Select two distinct real records in the same city')
     if len(req.note.strip())<5: raise HTTPException(400,'Add a review reason')

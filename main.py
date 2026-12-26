@@ -5,6 +5,8 @@ import sources
 import accounts
 import facts
 import moderation
+import owners
+import asyncio
 from chat_actions import explicit_action,explicit_sort,resolve_view
 from fastapi import FastAPI, HTTPException, Header, Request
 from fastapi.responses import FileResponse, JSONResponse
@@ -17,6 +19,7 @@ ROOT=Path(__file__).resolve().parent
 app=FastAPI(title='PGSweetPG',version='0.1.0')
 app.include_router(accounts.router)
 app.include_router(moderation.router)
+app.include_router(owners.router)
 
 @app.exception_handler(RequestValidationError)
 async def validation_error(request:Request,exc:RequestValidationError):
@@ -58,8 +61,8 @@ def health():
 
 @app.get('/api/config')
 async def config():
-    approved,available=await facts.snapshot()
-    return {'cities':CITIES,'amenities':AMENITIES,'nearby':NEARBY,'features':FEATURES,'defaults':default_preferences(),'accounts_enabled':accounts.enabled(),'contributions_enabled':available,'contribution_fields':facts.FIELD_LABELS,'llm_enabled':llm.enabled(),'llm_provider':llm.provider() if llm.enabled() else None,'llm_access_required':llm.access_required(),'map_tile_url':os.getenv('MAP_TILE_URL','https://tile.openstreetmap.org/{z}/{x}/{y}.png'),'map_attribution':os.getenv('MAP_TILE_ATTRIBUTION','© OpenStreetMap contributors'),'live_count':len(listings('live')),'demo_count':len(listings('demo')),'sources':sources.summary()}
+    (approved,available),(owner_rows,owner_available)=await asyncio.gather(facts.snapshot(),owners.listings())
+    return {'cities':CITIES,'amenities':AMENITIES,'nearby':NEARBY,'features':FEATURES,'defaults':default_preferences(),'accounts_enabled':accounts.enabled(),'contributions_enabled':available,'owners_enabled':owner_available,'owner_listing_count':len(owner_rows),'contribution_fields':facts.FIELD_LABELS,'llm_enabled':llm.enabled(),'llm_provider':llm.provider() if llm.enabled() else None,'llm_access_required':llm.access_required(),'map_tile_url':os.getenv('MAP_TILE_URL','https://tile.openstreetmap.org/{z}/{x}/{y}.png'),'map_attribution':os.getenv('MAP_TILE_ATTRIBUTION','© OpenStreetMap contributors'),'live_count':len(listings('live'))+len(owner_rows),'demo_count':len(listings('demo')),'sources':sources.summary()}
 
 @app.post('/api/search')
 async def search(req:Search):

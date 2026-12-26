@@ -108,5 +108,7 @@ def apply(rows,public_facts,today=None):
 async def listings(mode):
     rows=sources.load(mode)
     if mode=='demo': return rows,True
-    approved,available=await snapshot()
-    return apply(rows,approved),available
+    from owners import listings as owner_listings
+    import asyncio
+    (approved,available),(owner_rows,_)=await asyncio.gather(snapshot(),owner_listings())
+    return apply(rows+owner_rows,approved),available

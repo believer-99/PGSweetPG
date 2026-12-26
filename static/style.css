@@ -226,3 +226,6 @@ footer {padding:10px 2.5vw 24px;color:var(--muted);font-size:11px}
 .review-card h3,.review-card p{margin:0}
 .review-evidence{white-space:pre-wrap;background:#0e1621;padding:.7rem;border-radius:7px}
 @media(max-width:480px){.contribution-coordinate-inputs{grid-template-columns:1fr}.contribution-map{height:220px}}
+.owner-amenities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
+#owner-dialog{width:min(760px,96vw)}
+@media(max-width:600px){.owner-amenities{grid-template-columns:repeat(2,minmax(0,1fr))}}

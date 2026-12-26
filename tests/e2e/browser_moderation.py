@@ -51,7 +51,7 @@ def run(url):
         page.goto(url,wait_until='domcontentloaded')
         expect(page.locator('.listing')).to_have_count(15)
         page.locator('#mode').select_option('live')
-        expect(page.locator('#dataset-badge')).to_contain_text('Open-data prospects')
+        expect(page.locator('#dataset-badge')).to_contain_text('Real listings')
         page.locator('.listing').first.click()
         expect(page.locator('#detail')).to_be_visible()
         page.get_by_role('button',name='Suggest an update').click()

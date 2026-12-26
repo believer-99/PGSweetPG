@@ -11,6 +11,7 @@
   <script defer src="/static/app.js"></script>
   <script defer src="/static/account.js"></script>
   <script defer src="/static/contributions.js"></script>
+  <script defer src="/static/owners.js"></script>
 </head>
 <body>
 <header class="top">
@@ -21,6 +22,7 @@
     <button type="submit" id="search-btn">Find stays <span>↗</span></button>
   </form>
   <div class="top-actions">
+    <button id="owner-open" class="outline" hidden>List your PG</button>
     <button id="account-open" class="quiet">Sign in</button>
     <button id="assistant-open" class="quiet" aria-expanded="false" aria-controls="assistant-chat">AI assistant</button>
     <button id="shortlist" class="quiet">♡ Shortlist & compare <span id="short-count">0</span></button>
@@ -109,6 +111,7 @@
    </div>
    <div class="account-section"><h3>Saved stays <span id="account-saved-count" class="muted"></span></h3><div id="account-saved"></div></div>
    <div class="account-section"><div class="section-header"><h3>Recent search history</h3><button class="link" id="account-clear-history">Clear all</button></div><p class="small muted">Restore a saved search to rerun it against the current dataset. Results may change.</p><div id="account-history"></div></div>
+   <div class="account-section"><h3>PG owner workspace</h3><button id="owner-account-open" class="outline full" hidden>Manage my listings</button><p class="small muted" id="owner-account-note"></p></div>
    <div class="account-section"><div class="section-header"><h3>My suggestions</h3><button id="contribution-refresh" class="link">Refresh</button></div><div id="account-contributions" class="small muted">Sign in to track your contributions.</div><button id="moderation-open" class="primary full" hidden>Review community submissions</button></div>
   </section>
  </div>
@@ -134,6 +137,32 @@
  <p id="moderation-status" role="status" class="small muted"></p><div id="moderation-queue"></div><div id="entity-candidates"></div>
  </div>
 </dialog>
+<dialog id="owner-dialog" aria-labelledby="owner-title"><div class="dialog-content">
+ <div class="dialog-head"><div><h2 id="owner-title">List your PG</h2><p class="muted">Submit an authorized, real property offer for review.</p></div><button id="owner-close" class="close" aria-label="Close owner workspace">×</button></div>
+ <p id="owner-status" role="status" class="small"></p>
+ <form id="owner-register" class="account-form"><label>Business name<input id="owner-business" required minlength="2" maxlength="100"></label><label class="check"><input id="owner-attest" type="checkbox" required>I own or am authorized to represent this accommodation.</label><button class="primary" type="submit">Register as owner / manager</button><p class="small muted">Registration is self-attested, not verification. A moderator reviews each submitted offer.</p></form>
+ <section id="owner-member" hidden>
+ <p id="owner-business-label" class="muted"></p>
+ <form id="owner-submit" class="account-form">
+ <h3>New room offer</h3>
+ <div class="contribution-coordinate-inputs"><label>Property name<input id="owner-name" required minlength="2" maxlength="100"></label><label>Area / locality<input id="owner-area" required minlength="2" maxlength="100"></label></div>
+ <label>City<select id="owner-city"></select></label>
+ <p class="muted small">Click the PG building or entrance on the map, or enter coordinates.</p>
+ <div class="contribution-coordinate-inputs"><label>Latitude<input id="owner-lat" type="number" step="any" required></label><label>Longitude<input id="owner-lon" type="number" step="any" required></label></div><div id="owner-map" class="contribution-map" aria-label="Pick property location"></div>
+ <div class="contribution-coordinate-inputs"><label>Rent per person / month (₹)<input id="owner-rent" type="number" required min="500" max="1000000" step="1"></label><label>Deposit (₹, optional)<input id="owner-deposit" type="number" min="0" max="1000000" step="1"></label></div>
+ <div class="contribution-coordinate-inputs"><label>Room type<select id="owner-room" required><option value="">Select</option><option value="single">Single</option><option value="double">Double sharing</option><option value="triple">Triple sharing</option><option value="shared">Other shared</option></select></label><label>Eligibility<select id="owner-gender" required><option value="">Select</option><option value="men">Men</option><option value="women">Women</option><option value="unisex">Unisex</option></select></label></div>
+ <label>Vacancy reported<select id="owner-availability"><option value="">Unknown</option><option value="true">Available</option><option value="false">Not available</option></select></label>
+ <h3>Amenities</h3><p class="muted small">Leave unknown unless confirmed.</p><div id="owner-amenities" class="owner-amenities"></div>
+ <label>Offer observed on<input id="owner-date" type="date" required></label>
+ <label>Evidence for reviewer<textarea id="owner-evidence" minlength="10" maxlength="1000" rows="3" required placeholder="Explain authorization and how the offer can be independently verified."></textarea></label>
+ <label class="check"><input id="owner-consent" type="checkbox" required>I authorize publishing the property and offer details after review. I have permission to provide this information.</label>
+ <p class="small muted">Do not submit personal contact details, identification documents, or resident information. Review notes and your account stay private.</p>
+ <button id="owner-submit-button" class="primary full" type="submit">Submit offer for review</button>
+ </form>
+ <div class="account-section"><h3>My listing submissions</h3><button class="link" id="owner-refresh">Refresh</button><div id="owner-history"></div></div>
+ </section>
+ <section id="owner-mod" class="account-section" hidden><button id="owner-review-load" class="primary full">Review new owner listings</button><div id="owner-review-queue"></div></section>
+ </div></dialog>
 <div id="toast" role="status"></div>
 <footer>PGSweetPG prototype · <a href="https://docs.overturemaps.org/attribution/" target="_blank" rel="noopener">Overture attribution</a> · <a href="https://www.wikidata.org/wiki/Wikidata:Licensing" target="_blank" rel="noopener">Wikidata CC0</a> · <a href="https://github.com/Vonter/bbmp-trade-license" target="_blank" rel="noopener">BBMP archive ODbL</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · <a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener">Report a map issue</a></footer>
 </body>
