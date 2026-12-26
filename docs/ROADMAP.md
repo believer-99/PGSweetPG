@@ -24,17 +24,17 @@ Status legend: [x] implemented in MVP; [ ] future or unverified. A checked box d
 - [x] Neon marketplace layout: search + quick filters above, advanced sidebar and mobile disclosure.
 
 ## Data pipeline
-- [ ] Add licensed partner/owner ingestion and normalized room-level offers; distinguish rent, deposit, availability and freshness.
-- [ ] Add attribute-level evidence, source policies, review/expiry metadata and conflict reconciliation.
-- [ ] Cross-source entity resolution baseline and evaluation (no source assumed authorized).
-- [ ] Actual travel-time and neighborhood POI features from licensed sources.
+- [x] Owner-authorized single room-category offer intake, moderation and separate public snapshot (production migration required). Multi-offer grouping and partner feeds remain future work.
+- [x] Attribute-level evidence, expiry and moderator conflict checks.
+- [x] Review-only cross-source entity-resolution candidates; real labeled evaluation remains pending.
+- [x] Licensed neighborhood POI features (bounded straight-line proximity); real travel time remains pending.
 
 ## Applied ML
-- [ ] Collect consented paired preferences / ranked judgments; separate train and held-out users.
+- [x] Opt-in private paired comparison storage and city/dataset-specific models. Actual user-stratified research evaluation remains pending.
 - [ ] Compare static weighting, preference learning, deterministic rent/distance baselines and a learned ranker.
-- [ ] Measure NDCG@K, pairwise prediction accuracy, constraint violations and user interactions to reach a shortlist.
+- [x] Synthetic learning curves, NDCG@5/10, held-out pair agreement and strict-constraint audit; real-user shortlist interactions remain pending.
 - [ ] Calibrate reliability and uncertainty; ablate penalty terms and conduct cold start experiments.
-- [ ] Test active preference elicitation (uncertainty/information gain) against random pairs.
+- [x] Test active versus random pair selection on synthetic profiles, including noisy-label scenario.
 - [ ] Add grounded, source-cited review and property Q&A only when appropriate evidence is available.
 
 ## Deployment

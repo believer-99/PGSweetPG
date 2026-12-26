@@ -18,7 +18,7 @@ Compute d = utility(A) - utility(B) on jointly observed values only. For the agg
 
 ## Active query strategy
 
-Among the top 50 eligible match-ranked candidates, maximize the trace of the local Fisher information on the simplex tangent space: 25 * P * (1-P) * ||d - mean(d)||². This balances a near-uncertain choice and differentiating feature contrast. Exclude previously answered unordered pairs (last 200 sent by client), require different candidates and do not suggest zero-information comparisons. User can override with a manual pair. The heuristic is local, not full Bayesian uncertainty; it does not optimize long-term expected information gain. Complexity O(n log n + M² f), where M ≤ 50 and f is the number of features/attributes; weights are session-only.
+Among the top 50 eligible match-ranked candidates, maximize the trace of the local Fisher information on the simplex tangent space: 25 * P * (1-P) * ||d - mean(d)||². This balances a near-uncertain choice and differentiating feature contrast. Exclude previously answered unordered pairs (last 200 sent by client), require different candidates and do not suggest zero-information comparisons. User can override with a manual pair. The heuristic is local, not full Bayesian uncertainty; it does not optimize long-term expected information gain. Complexity O(n log n + M² f), where M ≤ 50 and f is the number of features/attributes; Guests use session-only weights; opted-in accounts can store city/dataset-specific weights privately (see [personalization](PERSONALIZATION.md)).
 
 ## Offline benchmark
 

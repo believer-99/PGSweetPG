@@ -79,3 +79,8 @@ Run tests: `python -m unittest discover -s tests -v`. GitHub Actions and the Chr
 - Guest sessions are not persistent. Optional Supabase auth requires provider setup; no booking, payment, owner outreach or automated scraping of restricted sites.
 - Optional LLM query extraction and grounded conversational filtering, not a general conversational agent. The ranking is interpretable and has a synthetic evaluation; real-user evaluation is next.
 - Prototype only; not production hardened. Vercel deployment and HTTPS on the custom domain were verified on 27 December 2026; ongoing uptime is not guaranteed.
+
+
+## Owner offers, neighborhood evidence and private learning
+
+Apply [003 owner listing migration](supabase/migrations/003_owner_listings.sql) and [004 opt-in personalization migration](supabase/migrations/004_personalization.sql) after the existing migrations. The new owner workspace, consented model storage and feature availability probes require no service key. See [owner workflow](docs/OWNERS.md), [personalization and evaluation](docs/PERSONALIZATION.md) and [data expansion](docs/DATA_SOURCES.md). Live listings include independently attributed source candidates and approved owner offers. The 1,870 retrieved neighborhood POI city-rows enrich 137 mapped candidates; they are not PG offers.

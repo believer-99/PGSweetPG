@@ -1,0 +1,235 @@
+{
+  "seed": 20261227,
+  "synthetic_profiles": 100,
+  "heldout_pairs_per_profile": 30,
+  "comparison_budgets": [
+    0,
+    1,
+    2,
+    4,
+    8
+  ],
+  "scope": "Fictional 15-candidate city lists; held-out pairs (not held-out properties), oracle shares features with ranker. Bootstrap intervals describe simulation only.",
+  "scenarios": [
+    {
+      "choice_flip_probability": 0,
+      "metrics_by_comparison_budget": {
+        "static": {
+          "0": {
+            "ndcg_at_5": 0.9416,
+            "ndcg_at_10": 0.9608,
+            "pair_agreement": 0.752,
+            "best_in_top3": 0.7
+          },
+          "1": {
+            "ndcg_at_5": 0.9416,
+            "ndcg_at_10": 0.9608,
+            "pair_agreement": 0.752,
+            "best_in_top3": 0.7
+          },
+          "2": {
+            "ndcg_at_5": 0.9416,
+            "ndcg_at_10": 0.9608,
+            "pair_agreement": 0.752,
+            "best_in_top3": 0.7
+          },
+          "4": {
+            "ndcg_at_5": 0.9416,
+            "ndcg_at_10": 0.9608,
+            "pair_agreement": 0.752,
+            "best_in_top3": 0.7
+          },
+          "8": {
+            "ndcg_at_5": 0.9416,
+            "ndcg_at_10": 0.9608,
+            "pair_agreement": 0.752,
+            "best_in_top3": 0.7
+          }
+        },
+        "random": {
+          "0": {
+            "ndcg_at_5": 0.9416,
+            "ndcg_at_10": 0.9608,
+            "pair_agreement": 0.752,
+            "best_in_top3": 0.7
+          },
+          "1": {
+            "ndcg_at_5": 0.9574,
+            "ndcg_at_10": 0.9686,
+            "pair_agreement": 0.7843,
+            "best_in_top3": 0.74
+          },
+          "2": {
+            "ndcg_at_5": 0.959,
+            "ndcg_at_10": 0.972,
+            "pair_agreement": 0.8,
+            "best_in_top3": 0.73
+          },
+          "4": {
+            "ndcg_at_5": 0.9668,
+            "ndcg_at_10": 0.9775,
+            "pair_agreement": 0.8163,
+            "best_in_top3": 0.74
+          },
+          "8": {
+            "ndcg_at_5": 0.9704,
+            "ndcg_at_10": 0.9795,
+            "pair_agreement": 0.8227,
+            "best_in_top3": 0.8
+          }
+        },
+        "active": {
+          "0": {
+            "ndcg_at_5": 0.9416,
+            "ndcg_at_10": 0.9608,
+            "pair_agreement": 0.752,
+            "best_in_top3": 0.7
+          },
+          "1": {
+            "ndcg_at_5": 0.9633,
+            "ndcg_at_10": 0.9736,
+            "pair_agreement": 0.8057,
+            "best_in_top3": 0.71
+          },
+          "2": {
+            "ndcg_at_5": 0.9683,
+            "ndcg_at_10": 0.9775,
+            "pair_agreement": 0.8233,
+            "best_in_top3": 0.78
+          },
+          "4": {
+            "ndcg_at_5": 0.9682,
+            "ndcg_at_10": 0.9773,
+            "pair_agreement": 0.807,
+            "best_in_top3": 0.81
+          },
+          "8": {
+            "ndcg_at_5": 0.9746,
+            "ndcg_at_10": 0.982,
+            "pair_agreement": 0.8283,
+            "best_in_top3": 0.82
+          }
+        }
+      },
+      "active_minus_static_pair_agreement_at_8": 0.0763,
+      "paired_bootstrap_95pct_interval": [
+        0.044,
+        0.107
+      ],
+      "strict_constraint_audit": {
+        "returned": 500,
+        "violations": 0
+      }
+    },
+    {
+      "choice_flip_probability": 0.15,
+      "metrics_by_comparison_budget": {
+        "static": {
+          "0": {
+            "ndcg_at_5": 0.9416,
+            "ndcg_at_10": 0.9608,
+            "pair_agreement": 0.752,
+            "best_in_top3": 0.7
+          },
+          "1": {
+            "ndcg_at_5": 0.9416,
+            "ndcg_at_10": 0.9608,
+            "pair_agreement": 0.752,
+            "best_in_top3": 0.7
+          },
+          "2": {
+            "ndcg_at_5": 0.9416,
+            "ndcg_at_10": 0.9608,
+            "pair_agreement": 0.752,
+            "best_in_top3": 0.7
+          },
+          "4": {
+            "ndcg_at_5": 0.9416,
+            "ndcg_at_10": 0.9608,
+            "pair_agreement": 0.752,
+            "best_in_top3": 0.7
+          },
+          "8": {
+            "ndcg_at_5": 0.9416,
+            "ndcg_at_10": 0.9608,
+            "pair_agreement": 0.752,
+            "best_in_top3": 0.7
+          }
+        },
+        "random": {
+          "0": {
+            "ndcg_at_5": 0.9416,
+            "ndcg_at_10": 0.9608,
+            "pair_agreement": 0.752,
+            "best_in_top3": 0.7
+          },
+          "1": {
+            "ndcg_at_5": 0.95,
+            "ndcg_at_10": 0.9639,
+            "pair_agreement": 0.7737,
+            "best_in_top3": 0.7
+          },
+          "2": {
+            "ndcg_at_5": 0.9431,
+            "ndcg_at_10": 0.9598,
+            "pair_agreement": 0.7763,
+            "best_in_top3": 0.66
+          },
+          "4": {
+            "ndcg_at_5": 0.9548,
+            "ndcg_at_10": 0.9667,
+            "pair_agreement": 0.7913,
+            "best_in_top3": 0.71
+          },
+          "8": {
+            "ndcg_at_5": 0.9593,
+            "ndcg_at_10": 0.9709,
+            "pair_agreement": 0.795,
+            "best_in_top3": 0.74
+          }
+        },
+        "active": {
+          "0": {
+            "ndcg_at_5": 0.9416,
+            "ndcg_at_10": 0.9608,
+            "pair_agreement": 0.752,
+            "best_in_top3": 0.7
+          },
+          "1": {
+            "ndcg_at_5": 0.9512,
+            "ndcg_at_10": 0.965,
+            "pair_agreement": 0.7907,
+            "best_in_top3": 0.7
+          },
+          "2": {
+            "ndcg_at_5": 0.9538,
+            "ndcg_at_10": 0.9686,
+            "pair_agreement": 0.7933,
+            "best_in_top3": 0.74
+          },
+          "4": {
+            "ndcg_at_5": 0.9519,
+            "ndcg_at_10": 0.9658,
+            "pair_agreement": 0.768,
+            "best_in_top3": 0.7
+          },
+          "8": {
+            "ndcg_at_5": 0.9652,
+            "ndcg_at_10": 0.9752,
+            "pair_agreement": 0.8123,
+            "best_in_top3": 0.74
+          }
+        }
+      },
+      "active_minus_static_pair_agreement_at_8": 0.0603,
+      "paired_bootstrap_95pct_interval": [
+        0.0263,
+        0.0947
+      ],
+      "strict_constraint_audit": {
+        "returned": 500,
+        "violations": 0
+      }
+    }
+  ]
+}
