@@ -129,7 +129,7 @@ def run(url):
             expect(page.locator('.listing')).to_have_count(15)
             page.locator('#mode').select_option('live')
             expect(page.locator('#dataset-badge')).to_contain_text('Open-data prospects')
-            expect(page.locator('.listing')).to_have_count(10)
+            expect(page.locator('.listing')).to_have_count(12)
             expect(page.locator('.listing').first).to_contain_text('Unknown')
             print('PASS: city switching and separation of real and synthetic data', flush=True)
 

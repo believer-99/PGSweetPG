@@ -13,7 +13,7 @@ pip install -r requirements.txt
 uvicorn main:app --reload
 ```
 
-Open http://127.0.0.1:8000. No API key is needed. Toggle **Open-data prospects** in the header to explore 473 candidate records (173 mapped, 300 historical and unlocated). Use the example queries or click the map to select a custom office location. All five cities contain 15 clearly marked fictional records for testing. Click a property, save it, and use **Shortlist** to compare an automatically suggested informative pair or select two current matches manually and update your ranking weights. Guests have session-only shortlist and weights. Optional signed-in profiles can persist saved preferences, queries and shortlisted properties; see [account setup](docs/ACCOUNTS.md). Leaflet is bundled under its included license; internet access is required for the basemap tiles. Browser tile requests use the OSM standard tile service for modest local interactive use, subject to its policy; configure another licensed tile provider for production. If the basemap is unavailable, pins still plot on the Leaflet map; if Leaflet fails to load there is a schematic offline coordinate view.
+Open http://127.0.0.1:8000. No API key is needed. Toggle **Open-data prospects** in the header to explore 582 candidate records (282 mapped, 300 historical and unlocated). Use the example queries or click the map to select a custom office location. All five cities contain 15 clearly marked fictional records for testing. Click a property, save it, and use **Shortlist** to compare an automatically suggested informative pair or select two current matches manually and update your ranking weights. Guests have session-only shortlist and weights. Optional signed-in profiles can persist saved preferences, queries and shortlisted properties; see [account setup](docs/ACCOUNTS.md). Leaflet is bundled under its included license; internet access is required for the basemap tiles. Browser tile requests use the OSM standard tile service for modest local interactive use, subject to its policy; configure another licensed tile provider for production. If the basemap is unavailable, pins still plot on the Leaflet map; if Leaflet fails to load there is a schematic offline coordinate view.
 
 ### Gemini-powered assistant (optional)
 
@@ -39,7 +39,8 @@ Optional Supabase Auth and per-user PostgreSQL storage with RLS: follow [docs/AC
 - `data/demo.json`: 75 reproducible, fictional examples across five cities. Rent, pins, features and nearby distances are synthetic, not real facts.
 - `data/osm.json`: 173 initial named map prospects imported on 26 December 2026 (Hyderabad 32, Bengaluru 93, Gurugram 10, Delhi 3, Pune 35); no unverified listings are mixed into the demo mode. OSM records are name-matched prospects, not owner-confirmed inventory. Price, availability, eligibility and facilities remain unknown unless present in authorized evidence.
 - `data/registry_bengaluru.json`: 300 historical BBMP business-name/ward records from a licensed archive, with no geocoding or verified availability.
-- `data/metro_wikidata.json`: 609 station rows across five overlapping city catchments; nearest retrieved metro distances augment 173 map prospects.
+- `data/osm_extended.json`: 111 additional name-matched prospects from expanded 5 km hub radii on 27 December 2026. Two obvious road-name matches in the initial snapshot are excluded at runtime. Total 282 mapped prospects.
+- `data/metro_wikidata.json`: 609 station rows across five overlapping city catchments; nearest retrieved metro distances augment 282 map prospects.
 - [Data provenance and import decisions](docs/DATA_SOURCES.md) explains the source licensing, counts, bounded collection, exclusions and reproduction. Candidate counts are not unique operational PG counts.
 - With internet access and an actual project contact email, run a small, one-shot query:
 
@@ -70,7 +71,7 @@ Run tests: `python -m unittest discover -s tests -v`. GitHub Actions and the Chr
 
 ## Deliberate limitations / next steps
 
-- 473 open-data candidate records shipped, including 173 mapped prospects and 300 historical registry records, but not verified inventory. No real rents, accommodation photos, reviews, or confirmed availability are supplied. The open-map dataset is separate from demo data.
+- 582 open-data candidate records shipped, including 282 mapped prospects and 300 historical registry records, but not verified inventory. No real rents, accommodation photos, reviews, or confirmed availability are supplied. The open-map dataset is separate from demo data.
 - No true route or commute-time calculation; all office distances are straight-line. Neighborhood distances in demo are fictional; open-data mode only includes nearest retrieved metro distances.
 - No address geocoder; select common business hubs or place a point on the map.
 - Guest sessions are not persistent. Optional Supabase auth requires provider setup; no booking, payment, owner outreach or automated scraping of restricted sites.

@@ -4,7 +4,7 @@
 
 | Source | Decision / reason |
 |---|---|
-| OpenStreetMap via Overpass | Allowed ODbL data; existing 173 mapped name-matched PG prospects. [Copyright](https://www.openstreetmap.org/copyright). |
+| OpenStreetMap via Overpass | Allowed ODbL data; 282 accepted mapped name-matched PG prospects. [Copyright](https://www.openstreetmap.org/copyright). |
 | Wikidata Query Service | CC0 item coordinates; retrieved metro station features (Q928830, limited bounding boxes). [Access](https://www.wikidata.org/wiki/Help:Data_access), [copyright](https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/Copyright). |
 | Vonter/BBMP archive | ODbL dataset of historical municipal applications; [upstream license, data dictionary and source](https://github.com/Vonter/bbmp-trade-license). Downloaded published compressed CSV once; not a live license register. |
 | OpenCity BBMP PG guidelines | [Public-domain policy and aggregate counts](https://data.opencity.in/dataset/bbmp-guidelines-to-pgs), not listing-level rents/availability. Not ingested as properties. |
@@ -13,10 +13,10 @@
 
 ## Actual retrieved snapshots
 
-- OSM: 173 mapped candidates across five cities (existing snapshot).
-- Wikidata: 609 station rows from five catchment-box queries (Hyderabad 58, Bengaluru 126, Gurugram 101, Delhi 275, Pune 49); overlapping boxes, not a unique national station count. All 173 mapped OSM candidates received a nearest retrieved metro distance.
+- OSM: 173 initial mapped candidates; the 27 December expanded 5 km hub query retrieved 289 city-query matches (including prior IDs), 116 new IDs, 111 accepted after excluding five obvious non-accommodation names. Two original road-name matches are also now excluded at runtime. **282 mapped prospects** across five cities.
+- Wikidata: 609 station rows from five catchment-box queries (Hyderabad 58, Bengaluru 126, Gurugram 101, Delhi 275, Pune 49); overlapping boxes, not a unique national station count. All 282 mapped OSM candidates received a nearest retrieved metro distance.
 - Historical BBMP archive: 953,871 source rows inspected; 32,563 PG-category application rows (all dates), 4,374 in 2026; 695 recent rows rejected by the explicit business-name/ward gate; 2,264 distinct eligible normalized name+ward combinations. Published latest 300 of those distinct combinations. This is a recent-name sample, not a representative market survey or count of operating PGs.
-- Total public open-data mode: 473 candidate records (173 mapped OSM + 300 unlocated Bengaluru archive records). Zero automatic cross-source links met the exact-name+locality rule. Possible duplicates remain; do not claim 473 unique physical properties. The sample contains no verified rents, room availability, contact info, or photos.
+- Total public open-data mode: 582 candidate records (282 mapped OSM + 300 unlocated Bengaluru archive records). Zero automatic cross-source links met the exact-name+locality rule. Possible duplicates remain; do not claim 473 unique physical properties. The sample contains no verified rents, room availability, contact info, or photos.
 - Synthetic mode: 75 fictional listings, always separate.
 
 ## Reproduction
@@ -45,7 +45,7 @@ The [India price sheet](https://developers.google.com/maps/billing-and-pricing/p
 
 ### Prepared Overture importer
 
-Tested the official `overturemaps` client against the 2026-12-16.0 Places release for a small Hyderabad catchment (longitude 78.33–78.40, latitude 17.41–17.48). The workspace could not resolve Overture's S3 endpoint, so no new real Overture data was downloaded and the deployed counts remain unchanged. An export obtained via the documented official client can be imported locally:
+Tested the official `overturemaps` client against the 2026-12-16.0 Places release for a small Hyderabad catchment (longitude 78.33–78.40, latitude 17.41–17.48). The workspace could not resolve Overture's S3 endpoint, so no new real Overture data was downloaded and no Overture records are counted. An export obtained via the documented official client can be imported locally:
 
 ```bash
 python -m pip install overturemaps
@@ -54,3 +54,18 @@ python scripts/import_overture.py /tmp/pgsweetpg-hyderabad.geojson --city Hydera
 ```
 
 Repeat bounded areas only as required; inspect candidate quality before committing `data/overture.json`. The importer requires an explicit PG-like name and either clearly accommodation wording or a lodging category, skips out-of-city/closed records, retains source ID/release/category, excludes contacts/ratings/private addresses and leaves rent/availability/amenities unknown. Overture and OSM/BBMP remain separately attributed source snapshots; runtime may display duplicate candidates (identity resolution still needs validation). No Overture record is counted until the real licensed file is imported.
+
+### Expanded OpenStreetMap coverage (27 December 2026)
+
+Five bounded Overpass queries completed successfully using 5 km radii around the existing office hubs and a 3-second interval between cities. Deduplicate OSM element IDs, preserve original city assignments, and exclude apparent road, college, cricket academy and tea-shop name matches. The new licensed snapshot is `data/osm_extended.json` (111 accepted additional IDs); the two rejected original names remain in the original provenance snapshot but are excluded from runtime. Source IDs are not physical-property de-duplication.
+
+| City | Initial raw OSM records | New accepted OSM IDs | Current mapped prospects | Historical BBMP | Displayed prospects |
+|---|---:|---:|---:|---:|---:|
+| Hyderabad | 32 | 18 | 50 | 0 | 50 |
+| Bengaluru | 93 | 87 | 178 | 300 | 478 |
+| Gurugram | 10 | 2 | 12 | 0 | 12 |
+| Delhi | 3 | 3 | 6 | 0 | 6 |
+| Pune | 35 | 1 | 36 | 0 | 36 |
+| Total | 173 | 111 | 282 | 300 | 582 |
+
+Reproduce with bounded opt-in collection: `python scripts/import_osm.py --city Hyderabad --city Bengaluru --city Gurugram --city Delhi --city Pune --radius-km 5 --additional`. Do not schedule unbounded public Overpass requests; snapshot content changes over time. All mapped records have a computed distance to nearest retrieved metro station, not confirmed route distance or an amenity guarantee. No verified prices or availability have been added.

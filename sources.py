@@ -6,6 +6,7 @@ import re
 import unicodedata
 
 from engine import haversine
+from source_quality import osm_candidate_name
 
 ROOT=Path(__file__).resolve().parent/'data'
 
@@ -73,7 +74,8 @@ def load(mode):
     if mode=='demo': return read('demo.json',[])
     if mode=='live':
         metro=read('metro_wikidata.json',{})
-        rows=combine(read('osm.json',[]),metro,read('registry_bengaluru.json',{}))[0]
+        osm={r['id']:r for r in read('osm.json',[])+read('osm_extended.json',[]) if osm_candidate_name(r.get('name'))}
+        rows=combine(list(osm.values()),metro,read('registry_bengaluru.json',{}))[0]
         # Keep independently licensed sources as separate snapshots. An identical
         # name alone is insufficient evidence that two listings are one business.
         return rows+[enrich_metro(r,metro) for r in read('overture.json',[])]

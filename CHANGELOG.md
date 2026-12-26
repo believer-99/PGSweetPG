@@ -23,6 +23,7 @@
 
 - Standardized PGSweetPG capitalization; nonmodal assistant dock with synchronized ranked results, map controls and explicit top-N/focus/sort actions.
 - Optional Supabase Auth, RLS-scoped private profiles, remembered query/result history and durable shortlist; migrations and setup guide.
+- Expanded bounded OpenStreetMap coverage: 111 additional accepted IDs; removed two apparent road-name matches from runtime. 282 mapped + 300 historical candidates.
 - Added Overture Places import adapter and data/API licensing feasibility documentation (no Overture snapshot retrieved in the workspace).
 
 ### Known limitations
