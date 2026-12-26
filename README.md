@@ -34,6 +34,8 @@ The model emits a validated preference patch and a bounded UI action, not listin
 
 Optional Supabase Auth and per-user PostgreSQL storage with RLS: follow [docs/ACCOUNTS.md](docs/ACCOUNTS.md) and apply the migration. Sign-in, saved preferences, shortlist and opt-in search history are implemented; email confirmation/SMTP and a real hosted test require provider setup. Guest mode is unchanged.
 
+Community enrichment: signed-in users submit field-level changes (rent, deposit, amenities, vacancy and map corrections) for moderator approval. Approved, fresh facts update the map, filters and personalized rankings without altering licensed snapshots. The moderation desk also offers review-only fuzzy entity-resolution candidates. Apply [migration and moderation setup](docs/CONTRIBUTIONS.md) after accounts.
+
 ## Data and import
 
 - `data/demo.json`: 75 reproducible, fictional examples across five cities. Rent, pins, features and nearby distances are synthetic, not real facts.
