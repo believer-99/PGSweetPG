@@ -6,6 +6,7 @@ state without relying on or generating traffic to third-party tile servers.
 from contextlib import contextmanager
 from pathlib import Path
 import os
+import re
 import socket
 import subprocess
 import sys
@@ -67,7 +68,7 @@ def run(url):
             expect(page.locator('.listing')).to_have_count(15)
             expect(page.locator('#map .price-pin')).to_have_count(15)
             expect(page.locator('#dataset-badge')).to_contain_text('Synthetic')
-            expect(page.locator('#map')).to_have_class(__import__('re').compile('leaflet-container'))
+            expect(page.locator('#map')).to_have_class(re.compile('leaflet-container'))
             page.screenshot(path=str(ARTIFACTS / 'desktop.png'))
             print('PASS: desktop startup, 15 ranked cards and 15 Leaflet pins', flush=True)
 
@@ -109,6 +110,7 @@ def run(url):
             page.locator('#mode').select_option('demo')
             expect(page.locator('.listing')).to_have_count(15)
             page.set_viewport_size({'width': 390, 'height': 844})
+            page.wait_for_function('''() => {const m=document.querySelector('#map').getBoundingClientRect(); const pins=[...document.querySelectorAll('#map .price-pin')];return pins.length===15&&pins.every(p=>{const r=p.getBoundingClientRect();return r.left>=m.left-2&&r.right<=m.right+2&&r.top>=m.top-2&&r.bottom<=m.bottom+2})}''')
             page.evaluate('window.scrollTo(0, 0)')
             assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth'), 'Mobile horizontal overflow'
             expect(page.get_by_role('heading', name='Find your home base.')).to_be_visible()
