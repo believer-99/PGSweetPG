@@ -64,7 +64,7 @@ def run(url):
         page.route('https://tile.openstreetmap.org/**', lambda route: route.abort())
         try:
             page.goto(url, wait_until='domcontentloaded')
-            expect(page).to_have_title('PGSweetPG — Find your home base')
+            expect(page).to_have_title('PGSWeetPG — Find your home base')
             expect(page.locator('.listing')).to_have_count(15)
             expect(page.locator('#map .price-pin')).to_have_count(15)
             expect(page.locator('#dataset-badge')).to_contain_text('Synthetic')
@@ -115,6 +115,13 @@ def run(url):
             assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth'), 'Mobile horizontal overflow'
             expect(page.get_by_role('heading', name='Find your home base.')).to_be_visible()
             page.screenshot(path=str(ARTIFACTS / 'mobile.png'))
+            expect(page.locator('#filters')).not_to_be_visible()
+            page.locator('#filter-toggle').click()
+            expect(page.locator('#filters')).to_be_visible()
+            expect(page.locator('#filter-toggle')).to_have_attribute('aria-expanded', 'true')
+            page.locator('#apply').click()
+            expect(page.locator('#filters')).not_to_be_visible()
+            expect(page.locator('#filter-toggle')).to_have_attribute('aria-expanded', 'false')
             assert not errors, f'Unexpected browser JavaScript errors: {errors}'
             print('PASS: mobile viewport and no uncaught browser JavaScript exceptions', flush=True)
         except Exception:
