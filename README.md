@@ -1,6 +1,6 @@
 # PGSweetPG — PG discovery MVP
 
-A map-first, personalized discovery prototype for Hyderabad, Bengaluru, Gurugram, Delhi and Pune. Try the [hosted MVP](https://pgsweetpg.ash99.dev). This is a research prototype, not a verified accommodation marketplace. The neon `PGSWeetPG` interface groups search and quick filters in the header, advanced filters in the sidebar, and ranked cards alongside a dark map.
+A map-first, personalized discovery prototype for Hyderabad, Bengaluru, Gurugram, Delhi and Pune. Try the [hosted MVP](https://pgsweetpg.ash99.dev). This is a research prototype, not a verified accommodation marketplace. The neon `PGSweetPG` interface groups search and quick filters in the header, advanced filters in the sidebar, and ranked cards alongside a dark map.
 
 ## Run locally (Python 3.12 recommended)
 

@@ -64,7 +64,7 @@ def run(url):
         page.route('https://tile.openstreetmap.org/**', lambda route: route.abort())
         try:
             page.goto(url, wait_until='domcontentloaded')
-            expect(page).to_have_title('PGSWeetPG — Find your home base')
+            expect(page).to_have_title('PGSweetPG — Find your home base')
             expect(page.locator('.listing')).to_have_count(15)
             expect(page.locator('#map .price-pin')).to_have_count(15)
             expect(page.locator('#dataset-badge')).to_contain_text('Synthetic')
