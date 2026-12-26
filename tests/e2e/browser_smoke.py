@@ -87,11 +87,22 @@ def run(url):
             expect(page.locator('#detail')).not_to_be_visible()
             print('PASS: natural-language filtering, property details and shortlist', flush=True)
 
+            page.locator('#assistant-open').click()
+            expect(page.locator('#assistant-chat')).to_be_visible()
+            page.locator('#assistant-query').fill('Prefer metro nearby')
+            with page.expect_response(lambda res: '/api/chat' in res.url and res.ok):
+                page.locator('#assistant-send').click()
+            expect(page.locator('#chat-messages')).to_contain_text('matching records')
+            page.locator('#assistant-close').click()
+            print('PASS: grounded assistant responds and updates preferences', flush=True)
+
             page.locator('#reset').click()
             expect(page.locator('.listing')).to_have_count(15)
-            page.locator('#shortlist').click()
+            with page.expect_response(lambda res: '/api/compare' in res.url and res.ok):
+                page.locator('#shortlist').click()
             expect(page.locator('#compare')).to_be_visible()
             expect(page.locator('.compare-card')).to_have_count(2)
+            expect(page.locator('#compare-content')).to_contain_text('informative trade-off')
             with page.expect_response(lambda res: '/api/feedback' in res.url and res.ok):
                 page.locator('#pair [data-pick="0"]').click()
             expect(page.locator('#compare')).not_to_be_visible()

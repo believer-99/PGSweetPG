@@ -17,6 +17,10 @@
 - Production Vercel Hobby deployment linked to GitHub main; backend, GitHub Actions and live browser checks passed.
 - Custom domain configured at Cloudflare and verified on Vercel; HTTPS certificate issued and public homepage and health endpoint validated on 27 December 2026.
 
+- Gemini structured preference patches, private demo access and grounded conversational search.
+- Licensed historical Bengaluru trade-license sample (300 candidates) and Wikidata metro distances for map prospects.
+- Active pair selection, projected pairwise learning, per-feature score explanations, and reproducible synthetic ranking benchmark.
+
 ### Known limitations
 - Real rents, room availability, reviews and photos are not yet verified; mapped prospects are not confirmed inventory.
 - Straight-line distances only; no traffic estimates or live commute routing.

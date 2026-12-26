@@ -42,7 +42,7 @@ Vercel's FastAPI preset detects the root `main.py` exposing `app` and the runtim
 
 1. Sign in to https://vercel.com/new and import `https://github.com/believer-99/PGSweetPG` from your GitHub account. When granting the Vercel GitHub app access, scope it to this repository rather than all repositories if possible.
 2. Choose your personal Hobby team (personal/noncommercial use only), name the project `pgsweetpg`, select root directory `.` and the automatically detected **FastAPI** preset. Leave build and output overrides unset.
-3. Deploy without an `OPENAI_API_KEY`. The deterministic parser is functional, and this avoids an exposed public endpoint consuming paid model credits. Before enabling it publicly, implement authentication/rate limiting, usage caps and privacy disclosure. For a local-only LLM test, use the environment variables in `.env.example`; do not commit credentials.
+3. Deploy initially without model credentials. The public deterministic parser is functional. To enable the private Gemini demo, follow the section below; do not enable unrestricted public model access.
 4. Verify the assigned `.vercel.app` URL: check `/`, `/api/config` and `/api/health`, then run `python tests/e2e/browser_smoke.py https://YOUR-ACTUAL-PROJECT.vercel.app` from the dev environment. Check the visual map with live tiles in a regular browser as well. The API health endpoint reports data counts but does not verify the real availability of PGs.
 5. Vercel can redeploy automatically when the connected repository changes. Monitor the Actions checks; a separate required-check/branch protection policy would be needed to enforce CI before merges. A first deployment is not proof of production readiness.
 
@@ -64,4 +64,13 @@ As of 26 December 2026 the GitHub repository is linked to the Vercel Hobby proje
 
 On 27 December 2026, the user completed Cloudflare DNS configuration and Vercel reported the custom domain verified and no longer misconfigured. Vercel still observed Cloudflare proxy IPs. An initial HTTPS request returned Cloudflare 525 (SSL handshake failed); a TLS certificate was issued through Vercel with automatic renewal enabled, resolving the error. HTTPS GET requests to both https://pgsweetpg.ash99.dev/ and https://pgsweetpg.ash99.dev/api/health returned HTTP 200. The original project-specific recommended CNAME is `pgsweetpg` → `7d29fa650b780b19.vercel-dns-017.com`; for a direct connection to Vercel, DNS-only mode is recommended. Do not modify working DNS without checking requirements and current settings. No Cloudflare records were modified by the assistant.
 
-A production LLM secret remains a separate future step. Keep the `OSM prospects` and synthetic modes separate and maintain source attribution. The public demo is not an independently verified listing marketplace.
+A production LLM secret remains a separate setup step. Keep the open-data prospects and synthetic modes separate and maintain source attribution. The public demo is not an independently verified listing marketplace.
+
+## Private Gemini demo
+
+1. In Vercel Project → Settings → Environment Variables, add `GEMINI_API_KEY` (Production only, sensitive), `AI_ACCESS_CODE` (a private random value, 24+ characters, sensitive), and optionally `GEMINI_MODEL` (defaults to `gemini-3.1-flash-lite`; select one supported by your Google AI Studio key). Generate an access code locally with `python -c "import secrets; print(secrets.token_urlsafe(32))"`. Keep the code private. Never put secrets in a public repository.
+2. Verify that the guarded implementation is deployed, then redeploy the latest production commit to apply environment changes.
+3. Open the assistant and enter only the access code in its private unlock field. Send a preference query and confirm the provider label reports Gemini; test a second follow-up. Without the code, calls use local rules. Without a valid access code configured in Vercel, the provider is disabled.
+4. Configure provider-side usage limits/quotas and billing alerts as appropriate; the application has a process-local request-rate and concurrency guard, **not** a distributed quota or guaranteed spending cap. Rotate the access code if leaked; do not publish it or enable the provider for anonymous users. A real API call is not covered by the mocked test suite.
+
+The query text and non-coordinate preferences can be sent to Google Gemini when unlocked; the model never receives property inventory. The backend generates summaries from actual ranked records.

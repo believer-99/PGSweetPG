@@ -13,22 +13,30 @@ pip install -r requirements.txt
 uvicorn main:app --reload
 ```
 
-Open http://127.0.0.1:8000. No API key is needed. Toggle **OSM prospects** in the header to explore the 173 initial real map records. Use the example queries or click the map to select a custom office location. All five cities contain 15 clearly marked fictional records for testing. Click a property, save it, and use **Shortlist** to compare two properties and update your ranking weights. The app does not store user sessions across reloads. Leaflet is bundled under its included license; internet access is required for the basemap tiles. Browser tile requests use the OSM standard tile service for modest local interactive use, subject to its policy; configure another licensed tile provider for production. If the basemap is unavailable, pins still plot on the Leaflet map; if Leaflet fails to load there is a schematic offline coordinate view.
+Open http://127.0.0.1:8000. No API key is needed. Toggle **Open-data prospects** in the header to explore 473 candidate records (173 mapped, 300 historical and unlocated). Use the example queries or click the map to select a custom office location. All five cities contain 15 clearly marked fictional records for testing. Click a property, save it, and use **Shortlist** to compare an automatically suggested informative pair or select two current matches manually and update your ranking weights. The app does not store user sessions across reloads. Leaflet is bundled under its included license; internet access is required for the basemap tiles. Browser tile requests use the OSM standard tile service for modest local interactive use, subject to its policy; configure another licensed tile provider for production. If the basemap is unavailable, pins still plot on the Leaflet map; if Leaflet fails to load there is a schematic offline coordinate view.
 
-### Optional LLM parser
+### Gemini-powered assistant (optional)
+
+The default is the offline rules parser. To enable Gemini locally:
 
 ```bash
-export OPENAI_API_KEY='your-key'
-export OPENAI_MODEL='gpt-4o-mini'   # or a compatible configured model
+read -rsp "Gemini API key: " GEMINI_API_KEY; echo
+export GEMINI_API_KEY
+export GEMINI_MODEL=gemini-3.1-flash-lite   # select a model supported by your key
 uvicorn main:app --reload
 ```
 
-Use your own supported OpenAI-compatible credentials/model; the key is server-side, never put it into static JavaScript. The server sends the search text to your selected provider; do not include sensitive details. When credentials are not configured or a provider call fails, the local rules parser is used. The provider request has not been validated with a live key. API output is allowlisted and validated; it is never used to invent property records, prices or coordinates. Queries update existing filters rather than always resetting them. The rules parser is deliberately limited to common phrases and known office areas; the map office picker handles other locations.
+On Vercel, set `GEMINI_API_KEY` and a **private** `AI_ACCESS_CODE` of at least 24 characters in the project's Production Environment Variables, then redeploy. The access code (not the key) unlocks the AI assistant for a browser session. Never commit either secret or embed it in client code. The public app uses the local parser. See [deployment and safety notes](docs/DEPLOYMENT.md).
+
+The model emits a validated preference patch, not listing facts. Unknown office locations require the map picker. The server ranks the active dataset and generates grounded replies with source/unknown-data caveats; follow-up questions modify current filters. An invalid or unavailable model falls back to local rules. Gemini requests are mocked in tests; a real API key and model entitlement must be verified separately. An OpenAI-compatible adapter is also available. Queries and non-coordinate preferences may be transmitted to the configured model provider after unlocking; do not include sensitive details.
 
 ## Data and import
 
 - `data/demo.json`: 75 reproducible, fictional examples across five cities. Rent, pins, features and nearby distances are synthetic, not real facts.
 - `data/osm.json`: 173 initial named map prospects imported on 26 December 2026 (Hyderabad 32, Bengaluru 93, Gurugram 10, Delhi 3, Pune 35); no unverified listings are mixed into the demo mode. OSM records are name-matched prospects, not owner-confirmed inventory. Price, availability, eligibility and facilities remain unknown unless present in authorized evidence.
+- `data/registry_bengaluru.json`: 300 historical BBMP business-name/ward records from a licensed archive, with no geocoding or verified availability.
+- `data/metro_wikidata.json`: 609 station rows across five overlapping city catchments; nearest retrieved metro distances augment 173 map prospects.
+- [Data provenance and import decisions](docs/DATA_SOURCES.md) explains the source licensing, counts, bounded collection, exclusions and reproduction. Candidate counts are not unique operational PG counts.
 - With internet access and an actual project contact email, run a small, one-shot query:
 
 ```bash
@@ -38,34 +46,29 @@ python scripts/import_osm.py --city Hyderabad --contact 'your-project-contact@ex
 
 This queries selected OSM nodes/ways/relations in bounded job-hub neighborhoods via Overpass, using explicit name patterns (PG, paying guest, co-living, working-professional hostel). It stores original OSM links and timestamps, skips private contact details and does not scrape Google Maps, Justdial or proprietary sites. OSM data coverage is incomplete and cannot establish that each candidate is actually a PG. OSM data © OpenStreetMap contributors, ODbL https://www.openstreetmap.org/copyright. Keep attribution and comply with applicable share-alike obligations for derived databases. Respect Overpass usage limits and public service policies; no recurring bulk jobs. For production use a suitable data provider or self-hosted service. OSM tile usage policy: https://operations.osmfoundation.org/policies/tiles/. For other websites use only properly licensed or explicitly permitted sources. The initial Hyderabad query covers a 2 km radius around HITEC City; the four other cities cover selected 3 km job-hub radii, not entire municipal areas.
 
-An owner/partner CSV importer is a good next step; real rent/amenity/photo coverage is the launch blocker. The import script currently uses only name matching; no cross-source entity-resolution training yet.
+An owner/partner CSV importer is a good next step; real rent/amenity/photo coverage is the launch blocker. The runtime attempts conservative exact normalized name/locality links (none in this snapshot); no trained entity-resolution model yet.
 
-## Research core
+## Research core: active personalized ranking
 
-`engine.py` implements a transparent baseline and experimental online preference update:
+The ranking pipeline separates hard constraints from soft priorities, measures feature-level contribution and uncertainty, updates a user's nonnegative weights using projected logistic gradient descent on explicit pairwise choices, and chooses the next informative pair using a Fisher-information criterion. Unknown values never form evidence of preference in the update. See [methodology and results](docs/RECOMMENDER.md) and [machine-readable evaluation](docs/evaluation.json).
 
-1. Hard filters first, using a three-valued logic: true, false, unknown. Unknown hard constraints are excluded by default. They may be included only by opting in, with a penalty and disclosure; a known violation is always excluded.
-2. Feature utilities: rent affordability, Haversine straight-line proximity, desired amenity satisfaction, nearby-place distances and attribute coverage. Missing attributes use cautious imputation. Coverage is not verification or calibrated reliability.
-3. Weighted sum plus uncertainty penalty: for active features, normalize user weights, calculate the weighted utility, subtract `0.15 * missing feature weight fraction` and `0.08 * unconfirmed hard constraint count`, and clip to [0,1]. The score is a ranking utility, not a probability or percent compatibility. Scores depend on preferences and are not globally comparable.
-4. Pairwise learning: one projected-gradient update from a user's explicit A-over-B choice. For feature difference d, estimate P(A > B)=sigmoid(w · d), update w += learning_rate*(1-P)*d, clip to nonnegative weights, and re-normalize. Missing feature comparisons are skipped. No training dataset or measured improvement claimed.
-
-Research hypothesis: uncertainty-aware preference learning improves top-k satisfaction while reducing the number of interactions required to identify a shortlist. Evaluate against rent/distance sorts and static weighted ranking using consented, human-rated real listings, held-out users, NDCG@k, pairwise accuracy and number of comparison interactions. Synthetic data only demonstrates functionality; it cannot validate research claims.
+Reproduce: `python scripts/evaluate_ranker.py`. Across 100 synthetic users, eight active comparisons improved mean NDCG@5 from 0.9519 (static weights) to 0.9783 and held-out pair agreement from 0.7683 to 0.8353. Random comparisons are a separate baseline. This is a deliberately controlled synthetic oracle experiment, not real-world validation or a trained production model.
 
 ## Project layout
 
-- `main.py`: FastAPI service, config, search, query parsing, feedback.
-- `engine.py`: feature computation, filters, scoring and pairwise update.
+- `main.py`: FastAPI service, config, search, query parsing, grounded chat, active pair selection, feedback.
+- `engine.py`: feature computation, filters, explainable scores, active pair selection and pairwise update.
 - `static/`: responsive web interface, map, detail, filters and comparison view.
-- `scripts/`: repeatable demo generation and authorized OSM import.
+- `scripts/`: repeatable demo generation, licensed imports and evaluation.
 - `tests/`: unit tests.
 
 Run tests: `python -m unittest discover -s tests -v`. GitHub Actions and the Chromium smoke test are configured. See [local setup, CI, deployment and custom-domain guide](docs/DEPLOYMENT.md) for more details.
 
 ## Deliberate limitations / next steps
 
-- 173 real OSM map prospects shipped, but not verified inventory. No real rents, accommodation photos, reviews, or confirmed availability are supplied. The open-map dataset is separate from demo data.
-- No true route or commute-time calculation; all office distances are straight-line. Neighborhood distances in demo are fictional; OSM import leaves them unknown.
+- 473 open-data candidate records shipped, including 173 mapped prospects and 300 historical registry records, but not verified inventory. No real rents, accommodation photos, reviews, or confirmed availability are supplied. The open-map dataset is separate from demo data.
+- No true route or commute-time calculation; all office distances are straight-line. Neighborhood distances in demo are fictional; open-data mode only includes nearest retrieved metro distances.
 - No address geocoder; select common business hubs or place a point on the map.
 - No login, durable session persistence, booking, payment, owner outreach or automated scraping of restricted sites.
-- Optional LLM query extraction, not a general conversational agent. Research ranking is an interpretable baseline; real preference data and training/evaluation are next.
+- Optional LLM query extraction and grounded conversational filtering, not a general conversational agent. The ranking is interpretable and has a synthetic evaluation; real-user evaluation is next.
 - Prototype only; not production hardened. Vercel deployment and HTTPS on the custom domain were verified on 27 December 2026; ongoing uptime is not guaranteed.

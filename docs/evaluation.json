@@ -1,0 +1,30 @@
+{
+  "seed": 20261227,
+  "synthetic_profiles": 100,
+  "comparisons_per_profile": 8,
+  "held_out_pairs_per_profile": 30,
+  "candidate_listings_per_profile": 15,
+  "scope": "Synthetic oracle with linear latent preferences; not real-user effectiveness.",
+  "metrics": {
+    "rent_only": {
+      "ndcg_at_5": 0.8278,
+      "heldout_pair_accuracy": 0.5637
+    },
+    "distance_only": {
+      "ndcg_at_5": 0.9246,
+      "heldout_pair_accuracy": 0.6773
+    },
+    "static_weights": {
+      "ndcg_at_5": 0.9519,
+      "heldout_pair_accuracy": 0.7683
+    },
+    "random_feedback": {
+      "ndcg_at_5": 0.9726,
+      "heldout_pair_accuracy": 0.8143
+    },
+    "active_feedback": {
+      "ndcg_at_5": 0.9783,
+      "heldout_pair_accuracy": 0.8353
+    }
+  }
+}
