@@ -1,6 +1,7 @@
 """Deterministic preference extraction and uncertainty-aware ranking."""
 from __future__ import annotations
 import math, re
+from itertools import combinations
 from typing import Any
 
 CITIES = {
@@ -115,44 +116,113 @@ def features(pg,p):
     distance=haversine(p['office'],pg.get('coords')); rent=pg.get('rent')
     vals={'rent':None if rent is None else 1/(1+rent/(p['max_rent'] or 12000)), 'distance':None if distance is None else math.exp(-distance/(p['max_distance'] or 5))}
     desired=list(dict.fromkeys(p['required']+p['preferred'])); amenities=pg.get('amenities',{})
-    if desired: vals['amenities']=sum(1 if amenities.get(k) is True else 0 if amenities.get(k) is False else .35 for k in desired)/len(desired)
+    if desired and any(amenities.get(k) is not None for k in desired): vals['amenities']=sum(1 if amenities.get(k) is True else 0 if amenities.get(k) is False else .35 for k in desired)/len(desired)
     else: vals['amenities']=None
     if p['nearby']:
-        pois=pg.get('nearby',{}); vals['lifestyle']=sum(math.exp(-pois[k]/1.5) if isinstance(pois.get(k),(int,float)) else .35 for k in p['nearby'])/len(p['nearby'])
+        pois=pg.get('nearby',{}); vals['lifestyle']=sum(math.exp(-pois[k]/1.5) if isinstance(pois.get(k),(int,float)) else .35 for k in p['nearby'])/len(p['nearby']) if any(pois.get(k) is not None for k in p['nearby']) else None
     else: vals['lifestyle']=None
     # Coverage is not a verification claim. Real confidence estimates require calibration.
     relevant=[rent,pg.get('room_type'),pg.get('gender')]+[amenities.get(k) for k in desired]+[pg.get('nearby',{}).get(k) for k in p['nearby']]
     vals['confidence']=sum(x is not None for x in relevant)/len(relevant)
     return vals,distance
 
+def active_features(p):
+    return [k for k in FEATURES if k not in ('amenities','lifestyle','distance')
+            or (k=='amenities' and (p['required'] or p['preferred']))
+            or (k=='lifestyle' and p['nearby']) or (k=='distance' and p['office'])]
+
+def normalized_weights(p):
+    active=active_features(p)
+    total=sum(p['weights'][k] for k in active)
+    return {k:p['weights'][k]/total if total else 1/len(active) for k in active}
+
+def missing_fraction(pg,p,v,k):
+    if k=='amenities':
+        desired=list(dict.fromkeys(p['required']+p['preferred']))
+        return sum(pg.get('amenities',{}).get(x) is None for x in desired)/len(desired)
+    if k=='lifestyle':
+        return sum(pg.get('nearby',{}).get(x) is None for x in p['nearby'])/len(p['nearby'])
+    return float(v[k] is None)
+
 def rank_listings(listings,p):
     results=[]
+    w=normalized_weights(p)
     for pg in listings:
         ok,unknown=matches(pg,p)
         if not ok: continue
         v,distance=features(pg,p)
-        active=[k for k in FEATURES if k not in ('amenities','lifestyle','distance') or (k=='amenities' and (p['required'] or p['preferred'])) or (k=='lifestyle' and p['nearby']) or (k=='distance' and p['office'])]
-        w={k:p['weights'][k] for k in active}; den=sum(w.values()) or 1
-        imputed={k:(v[k] if v[k] is not None else .35) for k in active}
-        utility=sum(w[k]*imputed[k] for k in active)/den
-        uncertainty=sum(w[k] for k in active if v[k] is None)/den
+        parts={k:w[k]*(v[k] if v[k] is not None else .35) for k in w}
+        utility=sum(parts.values())
+        uncertainty=sum(w[k]*missing_fraction(pg,p,v,k) for k in w)
         score=clamp(utility-.15*uncertainty-.08*len(unknown))
         reasons=[]
         if distance is not None: reasons.append(f'{distance:.1f} km from selected office (straight line)')
         if pg.get('rent') is not None and p['max_rent'] is not None: reasons.append(f'₹{p["max_rent"]-pg["rent"]:,.0f} under budget')
         if not unknown and p['required']: reasons.append('Meets listed required amenities')
         if unknown: reasons.append('Needs confirmation: '+', '.join(unknown))
-        results.append({**pg,'distance_km':None if distance is None else round(distance,2),'score':round(score*100,1),'features':v,'unknown_constraints':unknown,'reasons':reasons,'coverage':round(v['confidence']*100)})
+        results.append({**pg,'distance_km':None if distance is None else round(distance,2),'score':round(score*100,1),'features':v,'unknown_constraints':unknown,'reasons':reasons,'coverage':round(v['confidence']*100),'contributions':{k:round(x*100,2) for k,x in parts.items()},'uncertainty_penalty':round(15*uncertainty,2),'constraint_penalty':8*len(unknown)})
     def key(r):
         if p['sort']=='match': return (-r['score'],r['id'])
         if p['sort']=='confidence': return (-r['coverage'],-r['score'],r['id'])
         field={'rent':'rent','distance':'distance_km'}[p['sort']]; return (r[field] is None,r[field] if r[field] is not None else math.inf,-r['score'],r['id'])
     return sorted(results,key=key)
 
+PAIR_TEMPERATURE=5.0
+
+def pair_delta(p,a,b):
+    """Only jointly observed attributes provide a learning signal."""
+    av,_=features(a,p); bv,_=features(b,p)
+    diff={}
+    for k in active_features(p):
+        if k=='amenities':
+            desired=list(dict.fromkeys(p['required']+p['preferred']))
+            x,y=a.get('amenities',{}),b.get('amenities',{})
+            diff[k]=sum(int(x[t])-int(y[t]) for t in desired if x.get(t) is not None and y.get(t) is not None)/len(desired)
+        elif k=='lifestyle':
+            x,y=a.get('nearby',{}),b.get('nearby',{})
+            diff[k]=sum(math.exp(-x[t]/1.5)-math.exp(-y[t]/1.5) for t in p['nearby'] if x.get(t) is not None and y.get(t) is not None)/len(p['nearby'])
+        else:
+            diff[k]=av[k]-bv[k] if av[k] is not None and bv[k] is not None else 0.0
+    return diff
+
+def pair_probability(w,d):
+    return 1/(1+math.exp(-PAIR_TEMPERATURE*sum(w[k]*d[k] for k in w)))
+
+def project_simplex(v):
+    """Euclidean projection onto nonnegative weights summing to one."""
+    ordered=sorted(v.values(),reverse=True); cumulative=0; theta=0
+    for i,x in enumerate(ordered,1):
+        cumulative+=x
+        if x>(cumulative-1)/i: theta=(cumulative-1)/i
+    return {k:max(0,x-theta) for k,x in v.items()}
+
 def learn_weights(p,chosen,rejected,lr=.35):
-    """One projected pairwise logistic update. Session-only, no fabricated training data."""
-    a,_=features(chosen,p); b,_=features(rejected,p); w=p['weights']; s=sum(w.values()) or 1
-    diff={k:(a[k]-b[k]) if a[k] is not None and b[k] is not None else 0 for k in FEATURES}
-    z=sum(w[k]/s*diff[k] for k in FEATURES); prob=1/(1+math.exp(-z))
-    updated={k:max(0,w[k]/s+lr*(1-prob)*diff[k]) for k in FEATURES}; total=sum(updated.values()) or 1
-    return {k:round(100*updated[k]/total,2) for k in FEATURES}
+    """Projected gradient on pairwise logistic loss; no training on imputed values."""
+    w=normalized_weights(p); d=pair_delta(p,chosen,rejected)
+    if max(d.values())-min(d.values())<1e-9: return dict(p['weights'])
+    prob=pair_probability(w,d)
+    new=project_simplex({k:w[k]+lr*PAIR_TEMPERATURE*(1-prob)*d[k] for k in w})
+    # Keep inactive priorities intact relative to the total active mass.
+    active_mass=sum(p['weights'][k] for k in w)
+    combined={k:(new[k]*(active_mass or 100) if k in new else p['weights'][k]) for k in FEATURES}
+    total=sum(combined.values())
+    return {k:round(100*combined[k]/total,2) for k in FEATURES}
+
+def pair_key(a,b): return tuple(sorted((a,b)))
+
+def informative_pair(listings,p,excluded=(),pool_size=50):
+    """Greedy trace-Fisher criterion on eligible top-ranked candidates.
+    Center the feature difference on the simplex tangent space; differences
+    constant across all active dimensions cannot identify relative weights.
+    """
+    eligible=rank_listings(listings,{**p,'sort':'match'})[:pool_size]
+    blocked={pair_key(*pair) for pair in excluded}
+    w=normalized_weights(p); best=None; best_value=1e-12
+    for a,b in combinations(eligible,2):
+        if pair_key(a['id'],b['id']) in blocked: continue
+        d=pair_delta(p,a,b); prob=pair_probability(w,d)
+        mean=sum(d.values())/len(d)
+        value=prob*(1-prob)*sum((x-mean)**2 for x in d.values())*PAIR_TEMPERATURE**2
+        if value>best_value:
+            best=(a['id'],b['id'],round(value,6)); best_value=value
+    return best

@@ -6,7 +6,7 @@ from fastapi import FastAPI, HTTPException, Header
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
-from engine import CITIES,AMENITIES,NEARBY,FEATURES,default_preferences,normalize_preferences,extract_query,rank_listings,learn_weights
+from engine import CITIES,AMENITIES,NEARBY,FEATURES,default_preferences,normalize_preferences,extract_query,rank_listings,learn_weights,informative_pair,matches,pair_delta
 ROOT=Path(__file__).resolve().parent
 app=FastAPI(title='PGSweetPG',version='0.1.0')
 app.mount('/static',StaticFiles(directory=ROOT/'static'),name='static')
@@ -22,8 +22,11 @@ class Parse(BaseModel):
     query:str=Field(min_length=1,max_length=1500)
     preferences:dict=Field(default_factory=dict)
 class Feedback(Search):
-    chosen_id:str
-    rejected_id:str
+    chosen_id:str=Field(max_length=128)
+    rejected_id:str=Field(max_length=128)
+
+class Compare(Search):
+    seen:list[tuple[str,str]]=Field(default_factory=list,max_length=200)
 
 @app.get('/')
 def home(): return FileResponse(ROOT/'static/index.html')
@@ -88,9 +91,18 @@ async def chat(req:Chat,x_ai_access_code:str=Header(default='',max_length=128)):
     return {**parsed,'reply':grounded_reply(rows,parsed['preferences'],req.mode,parsed['changed']),
             'results':rows,'suggestions':['What if my budget is higher?','Prioritize commute distance','Prefer metro nearby']}
 
+@app.post('/api/compare')
+def compare(req:Compare):
+    if any(len(i)>128 for pair in req.seen for i in pair): raise HTTPException(400,'Invalid listing ID')
+    p=normalize_preferences(req.preferences)
+    pair=informative_pair(listings(req.mode),p,req.seen)
+    return {'pair':None if pair is None else list(pair[:2]),'information':None if pair is None else pair[2]}
+
 @app.post('/api/feedback')
 def feedback(req:Feedback):
     p=normalize_preferences(req.preferences); byid={r['id']:r for r in listings(req.mode)}
     a,b=byid.get(req.chosen_id),byid.get(req.rejected_id)
     if not a or not b or a['id']==b['id'] or a['city']!=p['city'] or b['city']!=p['city']: raise HTTPException(400,'Select two different listings in your city')
-    return {'weights':learn_weights(p,a,b),'message':'Weights updated from one explicit comparison.'}
+    if not matches(a,p)[0] or not matches(b,p)[0]: raise HTTPException(400,'Both properties must pass the current filters')
+    d=pair_delta(p,a,b); informative=max(d.values())-min(d.values())>=1e-9
+    return {'weights':learn_weights(p,a,b),'updated':informative,'message':'Weights updated from one explicit comparison.' if informative else 'No informative differences in known attributes; weights unchanged.'}

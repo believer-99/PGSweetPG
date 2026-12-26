@@ -44,7 +44,7 @@ def provider():
 
 def access_required():
     # Never expose a paid credential on serverless production without a gate.
-    return bool(os.getenv('VERCEL') or os.getenv('AI_ACCESS_CODE'))
+    return bool(os.getenv('VERCEL') or os.getenv('VERCEL_ENV') or os.getenv('VERCEL_URL') or os.getenv('AI_ACCESS_CODE'))
 
 
 def enabled():
