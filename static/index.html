@@ -19,6 +19,7 @@
     <button type="submit" id="search-btn">Find stays <span>↗</span></button>
   </form>
   <div class="top-actions">
+    <button id="assistant-open" class="quiet">AI assistant</button>
     <button id="shortlist" class="quiet">♡ Shortlist & compare <span id="short-count">0</span></button>
     <div class="mode"><label for="mode">Dataset</label><select id="mode"><option value="demo">Demo listings</option><option value="live">OSM prospects</option></select></div>
   </div>
@@ -70,6 +71,15 @@
 </main>
 <dialog id="detail"><div class="dialog-content" id="detail-content"></div></dialog>
 <dialog id="compare"><div class="dialog-content" id="compare-content"></div></dialog>
+<dialog id="assistant-chat" aria-labelledby="assistant-title">
+  <div class="dialog-content">
+    <div class="dialog-head"><div><h2 id="assistant-title">Stay assistant</h2><p class="muted">Refine your filters in conversation. Recommendations use the active dataset.</p></div><button id="assistant-close" class="close" aria-label="Close assistant">×</button></div>
+    <p id="assistant-provider" class="small muted"></p>
+    <div id="assistant-access" hidden><label for="ai-code">Private demo access code</label><div class="chat-form"><input id="ai-code" type="password" autocomplete="off" maxlength="128" placeholder="Access code (not API key)"><button id="unlock-ai" class="outline" type="button">Unlock</button></div><p class="small muted">Code stays in memory until you reload. If unlocked, queries and non-coordinate preferences may be sent to the model provider. Avoid private details.</p></div>
+    <div id="chat-messages" role="log" aria-live="polite" class="chat-messages"><div class="chat-message">Tell me about your budget, workplace and must-have amenities, or ask me to prioritize what's important.</div></div>
+    <form id="assistant-form" class="chat-form"><input id="assistant-query" aria-label="Message to stay assistant" maxlength="1500" placeholder="Prioritize metro access over amenities" required><button id="assistant-send" class="primary" type="submit">Send</button></form>
+  </div>
+</dialog>
 <div id="toast" role="status"></div>
 <footer>PGSWeetPG prototype · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · <a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener">Report a map issue</a></footer>
 </body>

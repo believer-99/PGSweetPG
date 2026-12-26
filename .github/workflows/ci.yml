@@ -19,6 +19,7 @@ jobs:
     timeout-minutes: 15
     env:
       OPENAI_API_KEY: ''
+      GEMINI_API_KEY: ''
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
