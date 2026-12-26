@@ -2,6 +2,7 @@ from pathlib import Path
 import json, os
 import llm
 import sources
+from chat_actions import explicit_action,explicit_sort,resolve_view
 from fastapi import FastAPI, HTTPException, Header
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
@@ -43,20 +44,22 @@ def search(req:Search):
     p=normalize_preferences(req.preferences)
     return {'preferences':p,'results':rank_listings(listings(req.mode),p)}
 
-async def parse_preferences(query,p,code=''):
+async def parse_preferences(query,p,code='',allow_actions=False):
     p=normalize_preferences(p); warning=None
     if llm.enabled() and llm.authorized(code):
         try:
-            result=await llm.extract(query,p,code)
+            result=await llm.extract(query,p,code,allow_actions=allow_actions)
             if result is not None:
-                updated,changed,provider=result
-                return {'preferences':updated,'changed':changed,'parser':provider,'warning':None}
+                updated,changed,provider=result[:3]
+                return {'preferences':updated,'changed':changed,'parser':provider,'warning':None,'model_action':result[3] if allow_actions else None}
             warning='Assistant is busy; using local rules.'
         except Exception:
             warning='LLM unavailable or response invalid; using local rules.'
     elif llm.enabled() and llm.access_required():
         warning='Private AI access not unlocked; using local rules.'
     p,changed=extract_query(query,p)
+    sort=explicit_sort(query)
+    if sort and sort!=p['sort']: p['sort']=sort; changed.append('sort')
     return {'preferences':p,'changed':changed,'parser':'Local rules','warning':warning}
 
 @app.post('/api/parse')
@@ -65,6 +68,7 @@ async def parse(req:Parse,x_ai_access_code:str=Header(default='',max_length=128)
 
 class Chat(Parse):
     mode:str='demo'
+    view_limit:int|None=Field(default=None,ge=1,le=50)
 
 def grounded_reply(rows,p,mode,changed):
     prefix='Demo results (fictional).' if mode=='demo' else 'Open-data prospects (historical or unverified).'
@@ -86,10 +90,19 @@ def grounded_reply(rows,p,mode,changed):
 @app.post('/api/chat')
 async def chat(req:Chat,x_ai_access_code:str=Header(default='',max_length=128)):
     data=listings(req.mode)
-    parsed=await parse_preferences(req.query,req.preferences,x_ai_access_code)
+    parsed=await parse_preferences(req.query,req.preferences,x_ai_access_code,allow_actions=True)
+    action=explicit_action(req.query) or parsed.pop('model_action',None)
+    parsed.pop('model_action',None)
+    sort=explicit_sort(req.query)
+    if sort and sort!=parsed['preferences']['sort']:
+        parsed['preferences']['sort']=sort
+        parsed['changed'].append('sort')
     rows=rank_listings(data,parsed['preferences'])
-    return {**parsed,'reply':grounded_reply(rows,parsed['preferences'],req.mode,parsed['changed']),
-            'results':rows,'suggestions':['What if my budget is higher?','Prioritize commute distance','Prefer metro nearby']}
+    shown,view=resolve_view(rows,parsed['preferences'],req.view_limit,action)
+    reply=grounded_reply(shown,parsed['preferences'],req.mode,parsed['changed'])
+    if view['message']: reply+='\n'+view['message']
+    return {**parsed,'reply':reply,'results':shown,'view':view,
+            'suggestions':['Show top 5','Highlight result 1','Fit the map','Show all results']}
 
 @app.post('/api/compare')
 def compare(req:Compare):

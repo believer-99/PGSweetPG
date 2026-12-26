@@ -180,3 +180,20 @@ footer {padding:10px 2.5vw 24px;color:var(--muted);font-size:11px}
 .chat-form {display:flex;gap:8px;align-items:center;margin-top:8px}
 .chat-form input {flex:1;min-width:0;border:1px solid var(--line);background:var(--input);color:var(--ink);padding:10px;border-radius:8px}
 #assistant-access {padding:10px;background:var(--input);border:1px solid var(--line);border-radius:8px}
+
+/* The assistant is a dock, not a modal: map and listing controls remain interactive. */
+[hidden] {display:none!important}
+.rank-number {font-size:11px;color:var(--violet);font-weight:700}
+.map-panel.assistant-visible #map {height:clamp(240px,36vh,400px);min-height:240px}
+#assistant-chat {border-top:1px solid var(--line);margin-top:12px}
+.assistant-content {padding:12px 2px 2px}
+.assistant-content .dialog-head h2 {font-size:18px}
+.assistant-content .dialog-head p {font-size:11px;margin:3px 0}
+.assistant-content #assistant-provider {margin:8px 0}
+.assistant-content .chat-messages {max-height:210px;min-height:86px;font-size:12px}
+.assistant-content #assistant-access {padding:7px}
+.assistant-content #assistant-access p {margin:4px 0 0}
+.assistant-suggestions,.chat-links {display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}
+.assistant-suggestions button {padding:6px 8px;font-size:11px;background:var(--raised);border:1px solid var(--line)}
+.chat-links button {max-width:100%;overflow-wrap:anywhere;text-align:left;white-space:normal}
+@media(max-width:600px){.map-panel.assistant-visible #map {height:270px;min-height:230px}.assistant-content .chat-messages{max-height:180px}}
