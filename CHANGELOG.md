@@ -11,6 +11,7 @@
 
 - Local environment setup guide, GitHub Actions and deterministic Chromium smoke checks.
 - Python 3.12 deployment configuration and `/api/health`; Vercel import and DNS instructions.
+- Actual Chromium desktop/mobile smoke checks passed locally; fixed map pin clipping after responsive viewport changes.
 
 ### Known limitations
 - Real rents, room availability, reviews and photos are not yet verified; mapped prospects are not confirmed inventory.

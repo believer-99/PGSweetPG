@@ -15,7 +15,8 @@ Status legend: [x] implemented in MVP; [ ] future or unverified. A checked box d
 - [x] Source links, ODbL attribution, clear distinction between synthetic data and real map prospects.
 - [x] Automated ranking and API tests.
 - [x] End-to-end browser smoke test and CI workflow implemented.
-- [ ] Confirm hosted CI run and full end-to-end check results.
+- [x] Local Chromium desktop/mobile smoke checks passed (26 December 2026).
+- [ ] Confirm hosted GitHub Actions run and deployed browser smoke checks.
 - [ ] Live LLM provider validation.
 - [ ] Public deployment and domain configuration.
 
