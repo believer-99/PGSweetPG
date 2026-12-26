@@ -16,9 +16,12 @@ Status legend: [x] implemented in MVP; [ ] future or unverified. A checked box d
 - [x] Automated ranking and API tests.
 - [x] End-to-end browser smoke test and CI workflow implemented.
 - [x] Local Chromium desktop/mobile smoke checks passed (26 December 2026).
-- [ ] Confirm hosted GitHub Actions run and deployed browser smoke checks.
+- [x] Confirm GitHub Actions run and validate deployed browser search, map tiles, and details.
 - [ ] Live LLM provider validation.
-- [ ] Public deployment and domain configuration.
+- [x] Public deployment on Vercel.
+- [ ] Configure custom domain DNS and verify HTTPS.
+
+- [x] Neon marketplace layout: search + quick filters above, advanced sidebar and mobile disclosure.
 
 ## Data pipeline
 - [ ] Add licensed partner/owner ingestion and normalized room-level offers; distinguish rent, deposit, availability and freshness.
@@ -36,6 +39,7 @@ Status legend: [x] implemented in MVP; [ ] future or unverified. A checked box d
 
 ## Deployment
 - [x] Vercel FastAPI deployment path documented (personal/non-commercial Hobby tier).
-- [ ] Import GitHub repo into Vercel, deploy and verify live URL.
+- [x] Import GitHub repo into Vercel, deploy and verify live URL.
 - [ ] Configure secrets server-side; protect API against abuse before exposing public endpoints.
-- [ ] Consider `pgsweetpg.ash99.dev` as a subdomain; do not modify DNS records without confirming the provider and deployment instructions.
+- [x] Attach `pgsweetpg.ash99.dev` to Vercel project.
+- [ ] Add the project-specific Cloudflare DNS record and verify custom-domain HTTPS.

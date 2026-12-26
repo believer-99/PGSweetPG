@@ -60,4 +60,8 @@ Reference: https://vercel.com/docs/domains/working-with-domains/add-a-domain .
 
 ## Status and limitations
 
-The repository has been prepared for the process above. Hosting account connection, live deployment, DNS configuration, hosted smoke checks and any production LLM secret are separate steps. Keep the `OSM prospects` and synthetic modes separate and maintain source attribution. The public demo is not an independently verified listing marketplace.
+As of 26 December 2026 the GitHub repository is linked to the Vercel Hobby project `pgsweetpg` (production branch `main`). The first production deployment is READY at https://pgsweetpg.vercel.app; the initial UI/test commit and validation evidence are recorded in [VALIDATION.md](VALIDATION.md). Subsequent pushes can trigger Vercel builds.
+
+The custom domain `pgsweetpg.ash99.dev` is attached and ownership-verified in Vercel, but DNS is not configured correctly yet. Authoritative DNS is Cloudflare. The project-specific recommended record returned by Vercel is CNAME `pgsweetpg` → `7d29fa650b780b19.vercel-dns-017.com` (DNS only, TTL Auto). Check for an existing exact-host record before adding or replacing anything; preserve other services, wildcard records and the apex. Confirm the expected record in Vercel if deploying later. No Cloudflare records were modified. DNS propagation and custom-domain HTTPS must still be checked.
+
+A production LLM secret remains a separate future step. Keep the `OSM prospects` and synthetic modes separate and maintain source attribution. The public demo is not an independently verified listing marketplace.

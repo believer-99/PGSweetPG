@@ -13,8 +13,12 @@
 - Python 3.12 deployment configuration and `/api/health`; Vercel import and DNS instructions.
 - Actual Chromium desktop/mobile smoke checks passed locally; fixed map pin clipping after responsive viewport changes.
 
+- Neon lime/violet marketplace design with top search and quick filters, sidebar preferences and mobile filter disclosure.
+- Production Vercel Hobby deployment linked to GitHub main; backend, GitHub Actions and live browser checks passed.
+- Custom domain added to Vercel; Cloudflare DNS configuration pending.
+
 ### Known limitations
 - Real rents, room availability, reviews and photos are not yet verified; mapped prospects are not confirmed inventory.
 - Straight-line distances only; no traffic estimates or live commute routing.
 - LLM integration requires a key and has not been tested with live credentials.
-- CI execution and deployed browser validation must be confirmed; deployment and DNS remain pending.
+- Production is live with the deterministic parser; the full automated hosted smoke test could not run through the workspace proxy, but the deployed browser search, map and detail checks passed. Cloudflare DNS and HTTPS for the custom domain remain pending.
