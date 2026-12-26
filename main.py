@@ -3,6 +3,8 @@ import json, os
 import llm
 import sources
 import accounts
+import facts
+import moderation
 from chat_actions import explicit_action,explicit_sort,resolve_view
 from fastapi import FastAPI, HTTPException, Header, Request
 from fastapi.responses import FileResponse, JSONResponse
@@ -14,6 +16,7 @@ from engine import CITIES,AMENITIES,NEARBY,FEATURES,default_preferences,normaliz
 ROOT=Path(__file__).resolve().parent
 app=FastAPI(title='PGSweetPG',version='0.1.0')
 app.include_router(accounts.router)
+app.include_router(moderation.router)
 
 @app.exception_handler(RequestValidationError)
 async def validation_error(request:Request,exc:RequestValidationError):
@@ -54,13 +57,16 @@ def health():
     return {'status':'ok','app':'PGSweetPG','version':app.version,'demo_count':len(listings('demo')),'live_count':len(listings('live')),'sources':sources.summary()}
 
 @app.get('/api/config')
-def config():
-    return {'cities':CITIES,'amenities':AMENITIES,'nearby':NEARBY,'features':FEATURES,'defaults':default_preferences(),'accounts_enabled':accounts.enabled(),'llm_enabled':llm.enabled(),'llm_provider':llm.provider() if llm.enabled() else None,'llm_access_required':llm.access_required(),'map_tile_url':os.getenv('MAP_TILE_URL','https://tile.openstreetmap.org/{z}/{x}/{y}.png'),'map_attribution':os.getenv('MAP_TILE_ATTRIBUTION','© OpenStreetMap contributors'),'live_count':len(listings('live')),'demo_count':len(listings('demo')),'sources':sources.summary()}
+async def config():
+    approved,available=await facts.snapshot()
+    return {'cities':CITIES,'amenities':AMENITIES,'nearby':NEARBY,'features':FEATURES,'defaults':default_preferences(),'accounts_enabled':accounts.enabled(),'contributions_enabled':available,'contribution_fields':facts.FIELD_LABELS,'llm_enabled':llm.enabled(),'llm_provider':llm.provider() if llm.enabled() else None,'llm_access_required':llm.access_required(),'map_tile_url':os.getenv('MAP_TILE_URL','https://tile.openstreetmap.org/{z}/{x}/{y}.png'),'map_attribution':os.getenv('MAP_TILE_ATTRIBUTION','© OpenStreetMap contributors'),'live_count':len(listings('live')),'demo_count':len(listings('demo')),'sources':sources.summary()}
 
 @app.post('/api/search')
-def search(req:Search):
+async def search(req:Search):
+    listings(req.mode)
+    data,available=await facts.listings(req.mode)
     p=normalize_preferences(req.preferences)
-    return {'preferences':p,'results':rank_listings(listings(req.mode),p)}
+    return {'preferences':p,'results':rank_listings(data,p),'contributions_available':available}
 
 async def parse_preferences(query,p,code='',allow_actions=False):
     p=normalize_preferences(p); warning=None
@@ -107,7 +113,8 @@ def grounded_reply(rows,p,mode,changed):
 
 @app.post('/api/chat')
 async def chat(req:Chat,x_ai_access_code:str=Header(default='',max_length=128)):
-    data=listings(req.mode)
+    listings(req.mode)
+    data,available=await facts.listings(req.mode)
     parsed=await parse_preferences(req.query,req.preferences,x_ai_access_code,allow_actions=True)
     action=explicit_action(req.query) or parsed.pop('model_action',None)
     parsed.pop('model_action',None)
@@ -119,19 +126,23 @@ async def chat(req:Chat,x_ai_access_code:str=Header(default='',max_length=128)):
     shown,view=resolve_view(rows,parsed['preferences'],req.view_limit,action)
     reply=grounded_reply(shown,parsed['preferences'],req.mode,parsed['changed'])
     if view['message']: reply+='\n'+view['message']
-    return {**parsed,'reply':reply,'results':shown,'view':view,
+    return {**parsed,'reply':reply,'results':shown,'view':view,'contributions_available':available,
             'suggestions':['Show top 5','Highlight result 1','Fit the map','Show all results']}
 
 @app.post('/api/compare')
-def compare(req:Compare):
+async def compare(req:Compare):
     if any(len(i)>128 for pair in req.seen for i in pair): raise HTTPException(400,'Invalid listing ID')
     p=normalize_preferences(req.preferences)
-    pair=informative_pair(listings(req.mode),p,req.seen)
+    listings(req.mode)
+    data,_=await facts.listings(req.mode)
+    pair=informative_pair(data,p,req.seen)
     return {'pair':None if pair is None else list(pair[:2]),'information':None if pair is None else pair[2]}
 
 @app.post('/api/feedback')
-def feedback(req:Feedback):
-    p=normalize_preferences(req.preferences); byid={r['id']:r for r in listings(req.mode)}
+async def feedback(req:Feedback):
+    listings(req.mode)
+    data,_=await facts.listings(req.mode)
+    p=normalize_preferences(req.preferences); byid={r['id']:r for r in data}
     a,b=byid.get(req.chosen_id),byid.get(req.rejected_id)
     if not a or not b or a['id']==b['id'] or a['city']!=p['city'] or b['city']!=p['city']: raise HTTPException(400,'Select two different listings in your city')
     if not matches(a,p)[0] or not matches(b,p)[0]: raise HTTPException(400,'Both properties must pass the current filters')

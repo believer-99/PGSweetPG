@@ -120,7 +120,9 @@ async def state(token,user):
     pro=await profile(token,user)
     history=await db('GET','pg_search_history',token,{'user_id':'eq.'+user['id'],'select':'id,query,preferences,mode,source,view_limit,result_ids,result_count,created_at','order':'created_at.desc','limit':'50'})
     saved=await db('GET','pg_shortlist',token,{'user_id':'eq.'+user['id'],'select':'listing_id,mode,created_at','order':'created_at.desc','limit':'500'})
-    lookup={r['id']:(r,mode) for mode in ('demo','live') for r in sources.load(mode)}
+    from facts import listings as current_listings
+    live,_=await current_listings('live')
+    lookup={r['id']:(r,mode) for mode,rows in [('demo',sources.load('demo')),('live',live)] for r in rows}
     records=[]
     for item in saved:
         rid=item['listing_id']
@@ -206,7 +208,9 @@ async def write_history(req:HistoryEntry,request:Request,response:Response):
     pro=await profile(token,user)
     if not pro['remember_history']: return {'saved':False}
     p=normalize_preferences(req.preferences)
-    rows=rank_listings(sources.load(req.mode),p)
+    from facts import listings as current_listings
+    data,_=await current_listings(req.mode)
+    rows=rank_listings(data,p)
     shown=rows[:req.view_limit] if req.view_limit else rows
     await db('POST','pg_search_history',token,body={'user_id':user['id'],'query':req.query.strip(),'preferences':p,'mode':req.mode,'source':req.source,'view_limit':req.view_limit,'result_ids':[r['id'] for r in shown[:100]],'result_count':len(rows)},prefer='return=minimal')
     return {'saved':True}
