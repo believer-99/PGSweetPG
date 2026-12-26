@@ -10,6 +10,7 @@
   <script defer src="/static/vendor/leaflet.js" crossorigin=""></script>
   <script defer src="/static/app.js"></script>
   <script defer src="/static/account.js"></script>
+  <script defer src="/static/contributions.js"></script>
 </head>
 <body>
 <header class="top">
@@ -108,7 +109,29 @@
    </div>
    <div class="account-section"><h3>Saved stays <span id="account-saved-count" class="muted"></span></h3><div id="account-saved"></div></div>
    <div class="account-section"><div class="section-header"><h3>Recent search history</h3><button class="link" id="account-clear-history">Clear all</button></div><p class="small muted">Restore a saved search to rerun it against the current dataset. Results may change.</p><div id="account-history"></div></div>
+   <div class="account-section"><div class="section-header"><h3>My suggestions</h3><button id="contribution-refresh" class="link">Refresh</button></div><div id="account-contributions" class="small muted">Sign in to track your contributions.</div><button id="moderation-open" class="primary full" hidden>Review community submissions</button></div>
   </section>
+ </div>
+</dialog>
+<dialog id="contribution-dialog" aria-labelledby="contribution-title">
+ <div class="dialog-content">
+  <div class="dialog-head"><div><h2 id="contribution-title">Suggest an update</h2><p id="contribution-property" class="muted"></p></div><button id="contribution-close" class="close" aria-label="Close suggestion">×</button></div>
+  <p class="small muted">Your suggestion stays pending until a moderator reviews it. Only the approved fact and observation date will be public.</p>
+  <form id="contribution-form" class="account-form">
+   <label>What would you like to update?<select id="contribution-field" required></select></label>
+   <div id="contribution-value"></div>
+   <label>When did you observe this?<input id="contribution-date" type="date" required></label>
+   <label>How do you know?<select id="contribution-evidence" required><option value="visit">Visited the property</option><option value="resident">Resident / stayed here</option><option value="owner">Owner / manager report</option><option value="public_source">Public source</option></select></label>
+   <label>Evidence for the reviewer<textarea id="contribution-note" minlength="10" maxlength="1000" rows="4" required placeholder="Explain what you observed, room category if relevant, and where it can be checked."></textarea></label>
+   <p class="small muted">Do not include phone numbers, names of residents, ID documents or other private information. Evidence notes are not public.</p>
+   <button id="contribution-submit" class="primary full" type="submit">Submit for review</button><p id="contribution-status" class="small" role="status"></p>
+  </form>
+ </div>
+</dialog>
+<dialog id="moderation-dialog" aria-labelledby="moderation-title">
+ <div class="dialog-content"><div class="dialog-head"><div><h2 id="moderation-title">Moderation desk</h2><p class="muted">Check evidence before publishing changes.</p></div><button id="moderation-close" class="close" aria-label="Close moderation">×</button></div>
+ <div class="account-buttons"><button id="moderation-refresh" class="outline">Refresh submissions</button><button id="entity-load" class="outline">Find possible duplicates</button></div>
+ <p id="moderation-status" role="status" class="small muted"></p><div id="moderation-queue"></div><div id="entity-candidates"></div>
  </div>
 </dialog>
 <div id="toast" role="status"></div>

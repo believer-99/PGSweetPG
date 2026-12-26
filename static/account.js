@@ -11,6 +11,7 @@
     el('account-guest').hidden=!!user;
     el('account-member').hidden=!user;
     el('account-open').textContent=user?(profile?.display_name||'My account'):'Sign in';
+    window.dispatchEvent(new CustomEvent('pg-account-state',{detail:{signedIn:!!user}}));
     if(!user)return;
     el('account-user-email').textContent=user.email;
     el('account-name').value=profile?.display_name||'';
@@ -85,6 +86,7 @@
   }
   window.account={
     signedIn:()=>!!user,
+    request:call,
     async saveListing(pg,value){
       await call('shortlist',{listing_id:pg.id,mode:pg.is_demo?'demo':'live',saved:value});
       if(value){if(!saved.some(x=>x.listing_id===pg.id))saved.unshift({listing_id:pg.id,mode:pg.is_demo?'demo':'live',name:pg.name,city:pg.city,listing:pg})}

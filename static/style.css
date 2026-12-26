@@ -211,3 +211,18 @@ footer {padding:10px 2.5vw 24px;color:var(--muted);font-size:11px}
 .account-section h3 {margin:0 0 8px;font-size:14px}
 #account-open {max-width:120px;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:600px){.account-item{align-items:flex-start;flex-direction:column}}
+/* Community contributions and moderator review */
+.contribution-section{margin-top:1.25rem;padding-top:1rem;border-top:1px solid var(--line,#293443)}
+.contribution-fact{display:grid;gap:.3rem;padding:.75rem 0;border-bottom:1px solid var(--line,#293443);overflow-wrap:anywhere}
+.contribution-fact small,.review-card small{display:block;line-height:1.5}
+.tag.reviewed{color:#b9ff61;border-color:#476d3e}
+#contribution-value{display:grid;gap:.6rem}
+.contribution-coordinate-inputs{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.contribution-map{height:260px;background:#15232b;border:1px solid #394957;border-radius:10px;z-index:0}
+#contribution-dialog textarea,#moderation-dialog textarea{width:100%;border:1px solid #394957;border-radius:8px;color:inherit;background:#0e1621;padding:.7rem;font:inherit;resize:vertical}
+#moderation-open{margin-top:1rem}
+#moderation-dialog{width:min(760px,96vw)}
+.review-card{display:grid;gap:.55rem;border:1px solid #394957;border-radius:10px;padding:1rem;margin:.8rem 0;overflow-wrap:anywhere}
+.review-card h3,.review-card p{margin:0}
+.review-evidence{white-space:pre-wrap;background:#0e1621;padding:.7rem;border-radius:7px}
+@media(max-width:480px){.contribution-coordinate-inputs{grid-template-columns:1fr}.contribution-map{height:220px}}
