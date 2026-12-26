@@ -15,10 +15,10 @@
 
 - Neon lime/violet marketplace design with top search and quick filters, sidebar preferences and mobile filter disclosure.
 - Production Vercel Hobby deployment linked to GitHub main; backend, GitHub Actions and live browser checks passed.
-- Custom domain added to Vercel; Cloudflare DNS configuration pending.
+- Custom domain configured at Cloudflare and verified on Vercel; HTTPS certificate issued and public homepage and health endpoint validated on 27 December 2026.
 
 ### Known limitations
 - Real rents, room availability, reviews and photos are not yet verified; mapped prospects are not confirmed inventory.
 - Straight-line distances only; no traffic estimates or live commute routing.
 - LLM integration requires a key and has not been tested with live credentials.
-- Production is live with the deterministic parser; the full automated hosted smoke test could not run through the workspace proxy, but the deployed browser search, map and detail checks passed. Cloudflare DNS and HTTPS for the custom domain remain pending.
+- Production is live with the deterministic parser; the full automated hosted smoke test could not run through the workspace proxy, but the deployed browser search, map and detail checks passed. Custom-domain HTTPS is active; ongoing uptime is not guaranteed.

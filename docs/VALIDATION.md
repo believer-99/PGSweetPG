@@ -28,3 +28,10 @@ Browser test used Playwright with a packaged Chromium executable because the sta
 - Vercel runtime log scan returned no error/fatal records in the 30-minute check window. No external log drains configured.
 
 Real map prospects remain unverified, and travel distance is straight-line.
+
+## Custom-domain verification — 27 December 2026
+
+- Cloudflare DNS setup confirmed by user; Vercel domain ownership verified and configuration accepted.
+- Initial custom-domain HTTPS returned Cloudflare HTTP 525. Issued a Vercel TLS certificate for the hostname with automatic renewal enabled.
+- Retested public HTTPS homepage and /api/health: both HTTP 200, correct app title and health payload (75 demo, 173 OSM prospects).
+- The Vercel hostname remains available as a fallback. Full interactive checks on the custom hostname have not been repeated.

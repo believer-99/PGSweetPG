@@ -1,6 +1,6 @@
 # PGSweetPG — PG discovery MVP
 
-A map-first, personalized discovery prototype for Hyderabad, Bengaluru, Gurugram, Delhi and Pune. Try the [hosted MVP](https://pgsweetpg.vercel.app). This is a research prototype, not a verified accommodation marketplace. The neon `PGSWeetPG` interface groups search and quick filters in the header, advanced filters in the sidebar, and ranked cards alongside a dark map.
+A map-first, personalized discovery prototype for Hyderabad, Bengaluru, Gurugram, Delhi and Pune. Try the [hosted MVP](https://pgsweetpg.ash99.dev). This is a research prototype, not a verified accommodation marketplace. The neon `PGSWeetPG` interface groups search and quick filters in the header, advanced filters in the sidebar, and ranked cards alongside a dark map.
 
 ## Run locally (Python 3.12 recommended)
 
@@ -68,4 +68,4 @@ Run tests: `python -m unittest discover -s tests -v`. GitHub Actions and the Chr
 - No address geocoder; select common business hubs or place a point on the map.
 - No login, durable session persistence, booking, payment, owner outreach or automated scraping of restricted sites.
 - Optional LLM query extraction, not a general conversational agent. Research ranking is an interpretable baseline; real preference data and training/evaluation are next.
-- Prototype only; not production hardened. Vercel deployment and domain setup are documented, but hosting status must be verified separately.
+- Prototype only; not production hardened. Vercel deployment and HTTPS on the custom domain were verified on 27 December 2026; ongoing uptime is not guaranteed.

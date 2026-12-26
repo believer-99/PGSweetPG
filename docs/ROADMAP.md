@@ -19,7 +19,7 @@ Status legend: [x] implemented in MVP; [ ] future or unverified. A checked box d
 - [x] Confirm GitHub Actions run and validate deployed browser search, map tiles, and details.
 - [ ] Live LLM provider validation.
 - [x] Public deployment on Vercel.
-- [ ] Configure custom domain DNS and verify HTTPS.
+- [x] Configure custom domain DNS and verify HTTPS.
 
 - [x] Neon marketplace layout: search + quick filters above, advanced sidebar and mobile disclosure.
 
@@ -42,4 +42,4 @@ Status legend: [x] implemented in MVP; [ ] future or unverified. A checked box d
 - [x] Import GitHub repo into Vercel, deploy and verify live URL.
 - [ ] Configure secrets server-side; protect API against abuse before exposing public endpoints.
 - [x] Attach `pgsweetpg.ash99.dev` to Vercel project.
-- [ ] Add the project-specific Cloudflare DNS record and verify custom-domain HTTPS.
+- [x] Configure the Cloudflare DNS record and verify custom-domain HTTPS.
