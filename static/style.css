@@ -197,3 +197,17 @@ footer {padding:10px 2.5vw 24px;color:var(--muted);font-size:11px}
 .assistant-suggestions button {padding:6px 8px;font-size:11px;background:var(--raised);border:1px solid var(--line)}
 .chat-links button {max-width:100%;overflow-wrap:anywhere;text-align:left;white-space:normal}
 @media(max-width:600px){.map-panel.assistant-visible #map {height:270px;min-height:230px}.assistant-content .chat-messages{max-height:180px}}
+.account-form {display:flex;flex-direction:column;gap:10px}
+.account-form label {display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted)}
+.account-form label.check {flex-direction:row}
+.account-form input:not([type=checkbox]) {padding:10px;border:1px solid var(--line);background:var(--input);color:var(--ink);border-radius:8px;width:100%;min-width:0}
+.account-buttons {display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.account-user,.account-item {display:flex;justify-content:space-between;align-items:center;gap:8px;overflow-wrap:anywhere}
+.account-user {margin:10px 0}
+.account-item {background:var(--input);border:1px solid var(--line);border-radius:8px;padding:10px;margin:6px 0}
+.account-item>div:first-child {min-width:0;flex:1}
+.account-item small {display:block;color:var(--muted);font-size:11px}
+.account-section {border-top:1px solid var(--line);padding-top:12px;margin-top:15px}
+.account-section h3 {margin:0 0 8px;font-size:14px}
+#account-open {max-width:120px;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:600px){.account-item{align-items:flex-start;flex-direction:column}}

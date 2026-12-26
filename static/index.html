@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="/static/style.css">
   <script defer src="/static/vendor/leaflet.js" crossorigin=""></script>
   <script defer src="/static/app.js"></script>
+  <script defer src="/static/account.js"></script>
 </head>
 <body>
 <header class="top">
@@ -19,6 +20,7 @@
     <button type="submit" id="search-btn">Find stays <span>↗</span></button>
   </form>
   <div class="top-actions">
+    <button id="account-open" class="quiet">Sign in</button>
     <button id="assistant-open" class="quiet" aria-expanded="false" aria-controls="assistant-chat">AI assistant</button>
     <button id="shortlist" class="quiet">♡ Shortlist & compare <span id="short-count">0</span></button>
     <div class="mode"><label for="mode">Dataset</label><select id="mode"><option value="demo">Demo listings</option><option value="live">Open-data prospects</option></select></div>
@@ -82,7 +84,34 @@
 <dialog id="detail"><div class="dialog-content" id="detail-content"></div></dialog>
 <dialog id="compare"><div class="dialog-content" id="compare-content"></div></dialog>
 
+<dialog id="account-dialog" aria-labelledby="account-title">
+ <div class="dialog-content">
+  <div class="dialog-head"><div><h2 id="account-title">Your account</h2><p class="muted">Save stays, preferences and searches across devices.</p></div><button id="account-close" class="close" aria-label="Close account">×</button></div>
+  <p id="account-status" class="muted" role="status"></p>
+  <section id="account-guest">
+   <form id="account-login" class="account-form">
+    <label>Email<input type="email" id="account-email" maxlength="254" autocomplete="email" required></label>
+    <label>Password<input type="password" id="account-password" minlength="8" maxlength="256" autocomplete="current-password" required></label>
+    <div class="account-buttons"><button class="primary" type="submit" id="account-signin">Sign in</button><button class="outline" type="button" id="account-signup">Create account</button></div>
+    <p class="small muted">Authentication is provided by Supabase. New accounts may require email confirmation. Guest search remains available.</p>
+   </form>
+  </section>
+  <section id="account-member" hidden>
+   <div class="account-user"><strong id="account-user-email"></strong><button id="account-logout" class="outline">Sign out</button></div>
+   <div class="account-section"><h3>Profile &amp; preferences</h3>
+    <form id="account-profile" class="account-form">
+     <label>Display name<input id="account-name" maxlength="80" placeholder="Your name"></label>
+     <label class="check"><input id="account-remember" type="checkbox"> Remember my typed searches and assistant queries</label>
+     <p class="small muted">Off by default. If enabled, your queries, search filters, and up to 100 result IDs are stored privately in your account. Avoid sensitive details; history can be deleted below.</p>
+     <div class="account-buttons"><button id="account-save-settings" class="outline" type="submit">Save settings</button><button id="account-save-preferences" class="primary" type="button">Save current preferences</button></div>
+    </form>
+   </div>
+   <div class="account-section"><h3>Saved stays <span id="account-saved-count" class="muted"></span></h3><div id="account-saved"></div></div>
+   <div class="account-section"><div class="section-header"><h3>Recent search history</h3><button class="link" id="account-clear-history">Clear all</button></div><p class="small muted">Restore a saved search to rerun it against the current dataset. Results may change.</p><div id="account-history"></div></div>
+  </section>
+ </div>
+</dialog>
 <div id="toast" role="status"></div>
-<footer>PGSweetPG prototype · <a href="https://www.wikidata.org/wiki/Wikidata:Licensing" target="_blank" rel="noopener">Wikidata CC0</a> · <a href="https://github.com/Vonter/bbmp-trade-license" target="_blank" rel="noopener">BBMP archive ODbL</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · <a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener">Report a map issue</a></footer>
+<footer>PGSweetPG prototype · <a href="https://docs.overturemaps.org/attribution/" target="_blank" rel="noopener">Overture attribution</a> · <a href="https://www.wikidata.org/wiki/Wikidata:Licensing" target="_blank" rel="noopener">Wikidata CC0</a> · <a href="https://github.com/Vonter/bbmp-trade-license" target="_blank" rel="noopener">BBMP archive ODbL</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · <a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener">Report a map issue</a></footer>
 </body>
 </html>

@@ -74,3 +74,7 @@ A production LLM secret remains a separate setup step. Keep the open-data prospe
 4. Configure provider-side usage limits/quotas and billing alerts as appropriate; the application has a process-local request-rate and concurrency guard, **not** a distributed quota or guaranteed spending cap. Rotate the access code if leaked; do not publish it or enable the provider for anonymous users. A real API call is not covered by the mocked test suite.
 
 The query text and non-coordinate preferences can be sent to Google Gemini when unlocked; the model never receives property inventory. The backend generates summaries from actual ranked records.
+
+## Account storage
+
+For the optional persistent account service, connect a free Supabase project, apply the SQL migration, configure authentication/redirect settings and redeploy. [Account setup and validation](ACCOUNTS.md) documents the steps. The deterministic guest search works even without Supabase.

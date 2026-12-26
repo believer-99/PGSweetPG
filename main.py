@@ -2,14 +2,32 @@ from pathlib import Path
 import json, os
 import llm
 import sources
+import accounts
 from chat_actions import explicit_action,explicit_sort,resolve_view
-from fastapi import FastAPI, HTTPException, Header
-from fastapi.responses import FileResponse
+from fastapi import FastAPI, HTTPException, Header, Request
+from fastapi.responses import FileResponse, JSONResponse
+from fastapi.exceptions import RequestValidationError
+from fastapi.exception_handlers import request_validation_exception_handler
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from engine import CITIES,AMENITIES,NEARBY,FEATURES,default_preferences,normalize_preferences,extract_query,rank_listings,learn_weights,informative_pair,matches,pair_delta
 ROOT=Path(__file__).resolve().parent
 app=FastAPI(title='PGSweetPG',version='0.1.0')
+app.include_router(accounts.router)
+
+@app.exception_handler(RequestValidationError)
+async def validation_error(request:Request,exc:RequestValidationError):
+    if request.url.path.startswith('/api/account/'):
+        return JSONResponse(status_code=422,content={'detail':'Invalid account request. Check the entered fields.'},headers={'Cache-Control':'no-store'})
+    return await request_validation_exception_handler(request,exc)
+
+@app.middleware('http')
+async def account_no_cache(request,call_next):
+    response=await call_next(request)
+    if request.url.path.startswith('/api/account/'):
+        response.headers['Cache-Control']='no-store'
+    return response
+
 app.mount('/static',StaticFiles(directory=ROOT/'static'),name='static')
 
 def listings(mode):
@@ -37,7 +55,7 @@ def health():
 
 @app.get('/api/config')
 def config():
-    return {'cities':CITIES,'amenities':AMENITIES,'nearby':NEARBY,'features':FEATURES,'defaults':default_preferences(),'llm_enabled':llm.enabled(),'llm_provider':llm.provider() if llm.enabled() else None,'llm_access_required':llm.access_required(),'map_tile_url':os.getenv('MAP_TILE_URL','https://tile.openstreetmap.org/{z}/{x}/{y}.png'),'map_attribution':os.getenv('MAP_TILE_ATTRIBUTION','© OpenStreetMap contributors'),'live_count':len(listings('live')),'demo_count':len(listings('demo')),'sources':sources.summary()}
+    return {'cities':CITIES,'amenities':AMENITIES,'nearby':NEARBY,'features':FEATURES,'defaults':default_preferences(),'accounts_enabled':accounts.enabled(),'llm_enabled':llm.enabled(),'llm_provider':llm.provider() if llm.enabled() else None,'llm_access_required':llm.access_required(),'map_tile_url':os.getenv('MAP_TILE_URL','https://tile.openstreetmap.org/{z}/{x}/{y}.png'),'map_attribution':os.getenv('MAP_TILE_ATTRIBUTION','© OpenStreetMap contributors'),'live_count':len(listings('live')),'demo_count':len(listings('demo')),'sources':sources.summary()}
 
 @app.post('/api/search')
 def search(req:Search):
